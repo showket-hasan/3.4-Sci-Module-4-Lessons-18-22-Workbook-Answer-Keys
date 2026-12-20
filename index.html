@@ -1,0 +1,2641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeoScience Level 3 (SMBP 3.4) — Module 4, Lessons 18–22 Workbook Answer Keys</title>
+  <style>
+    :root {
+      --navy-950: #0b132b;
+      --navy-900: #132043;
+      --navy-800: #1e3163;
+      --indigo-700: #312e81;
+      --indigo-600: #4338ca;
+      --indigo-100: #e0e7ff;
+      --indigo-50: #eef2ff;
+      --gold-600: #b45309;
+      --gold-500: #d97706;
+      --gold-100: #fef3c7;
+      --gold-50: #fffbeb;
+      --emerald-700: #047857;
+      --emerald-600: #059669;
+      --emerald-100: #d1fae5;
+      --emerald-50: #ecfdf5;
+      --crimson-700: #b91c1c;
+      --crimson-600: #dc2626;
+      --crimson-100: #fee2e2;
+      --crimson-50: #fef2f2;
+      --teal-700: #0f766e;
+      --teal-50: #f0fdfa;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50: #f8fafc;
+      --white: #ffffff;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+      --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.10);
+      --shadow-lg: 0 10px 28px rgba(15, 23, 42, 0.14);
+      --radius-md: 10px;
+      --radius-lg: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Times New Roman", Times, "TH Sarabun New", "Sarabun", Georgia, serif;
+      background: linear-gradient(180deg, #f0f4fa 0%, #f8fafc 35%, #eef2f7 100%);
+      color: var(--slate-900);
+      line-height: 1.55;
+      font-size: 16px;
+      min-height: 100vh;
+    }
+
+    /* Header Banner */
+    .hero-header {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 48%, var(--indigo-700) 100%);
+      color: var(--white);
+      padding: 24px 20px 20px;
+      border-bottom: 4px solid var(--gold-500);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 12% 24%, rgba(254, 243, 199, 0.14) 1px, transparent 1.5px),
+        radial-gradient(circle at 82% 18%, rgba(224, 231, 255, 0.18) 1.5px, transparent 2px),
+        radial-gradient(circle at 65% 75%, rgba(254, 243, 199, 0.12) 1px, transparent 1.5px),
+        radial-gradient(circle at 92% 68%, rgba(255, 255, 255, 0.15) 1px, transparent 1.5px);
+      background-size: 260px 140px;
+      pointer-events: none;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .school-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(254, 243, 199, 0.35);
+      color: var(--gold-100);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+
+    .hero-title {
+      font-size: clamp(22px, 3vw, 31px);
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      line-height: 1.22;
+      margin-bottom: 4px;
+    }
+
+    .hero-subtitle {
+      font-size: 15.5px;
+      color: #cbd5e1;
+      font-style: italic;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn {
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn-gold {
+      background: var(--gold-500);
+      color: var(--white);
+      border-color: #f59e0b;
+    }
+    .btn-gold:hover { background: var(--gold-600); }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.10);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.20); }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--navy-900);
+      border-color: var(--slate-300);
+    }
+    .btn-outline:hover { background: var(--slate-100); border-color: var(--navy-800); }
+
+    .btn-emerald {
+      background: var(--emerald-600);
+      color: var(--white);
+    }
+    .btn-emerald:hover { background: var(--emerald-700); }
+
+    .btn-crimson {
+      background: var(--crimson-600);
+      color: var(--white);
+    }
+    .btn-crimson:hover { background: var(--crimson-700); }
+
+    .btn-sm {
+      font-size: 13px;
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+
+    /* Dashboard Strip */
+    .dashboard-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      margin: -12px auto 18px;
+      padding: 16px 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      align-items: center;
+    }
+
+    .student-inputs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--slate-200);
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .input-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .field-input {
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 14.5px;
+      padding: 6px 10px;
+      border: 1px solid var(--slate-300);
+      border-radius: 6px;
+      background: var(--slate-50);
+      color: var(--slate-900);
+      min-width: 170px;
+    }
+
+    .field-input:focus {
+      outline: 2px solid var(--indigo-600);
+      background: var(--white);
+    }
+
+    .mode-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .toggle-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--slate-300);
+      background: var(--slate-50);
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .toggle-pill.active {
+      background: var(--indigo-700);
+      color: var(--white);
+      border-color: var(--indigo-700);
+    }
+
+    .toggle-pill.active-gold {
+      background: var(--gold-500);
+      color: var(--white);
+      border-color: var(--gold-600);
+    }
+
+    .stat-box {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+    }
+
+    .stat-label {
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--slate-600);
+      font-weight: 700;
+    }
+
+    .stat-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--navy-900);
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+
+    .stat-sub {
+      font-size: 12.5px;
+      color: var(--slate-500);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: var(--slate-200);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--indigo-600), var(--emerald-600));
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    /* Lesson Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .tab-btn {
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--slate-300);
+      background: var(--white);
+      color: var(--navy-900);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--indigo-600);
+      background: var(--indigo-50);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--navy-900), var(--indigo-700));
+      color: var(--white);
+      border-color: var(--navy-950);
+      box-shadow: var(--shadow-md);
+    }
+
+    .tab-badge {
+      font-size: 12px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--slate-100);
+      color: var(--slate-700);
+    }
+
+    .tab-btn.active .tab-badge {
+      background: rgba(255, 255, 255, 0.22);
+      color: var(--gold-100);
+    }
+
+    /* Lesson Header & Toolbar */
+    .lesson-banner {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-left: 6px solid var(--indigo-700);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lesson-code {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--indigo-700);
+      background: var(--indigo-50);
+      border: 1px solid var(--indigo-100);
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .lesson-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--navy-950);
+      line-height: 1.25;
+    }
+
+    .lesson-meta {
+      font-size: 14.5px;
+      color: var(--slate-600);
+      margin-top: 3px;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      background: var(--white);
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--slate-200);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--slate-300);
+      background: var(--slate-50);
+      color: var(--slate-700);
+      cursor: pointer;
+    }
+
+    .filter-pill.active {
+      background: var(--navy-900);
+      color: var(--white);
+      border-color: var(--navy-900);
+    }
+
+    /* Section Cards */
+    .section-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+
+    .section-header {
+      background: linear-gradient(90deg, var(--slate-50) 0%, var(--indigo-50) 100%);
+      border-bottom: 1px solid var(--slate-200);
+      padding: 13px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title {
+      font-size: 18.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .page-chip {
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--navy-900);
+      color: var(--gold-100);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .section-direction {
+      padding: 10px 18px;
+      background: #fcfdff;
+      border-bottom: 1px dashed var(--slate-200);
+      font-size: 14.5px;
+      color: var(--slate-700);
+      font-style: italic;
+    }
+
+    .section-body {
+      padding: 16px 18px;
+    }
+
+    /* Question Items */
+    .item-row {
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      margin-bottom: 11px;
+      background: var(--white);
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .item-row:last-child { margin-bottom: 0; }
+
+    .item-row.status-correct {
+      border-color: #6ee7b7;
+      background: var(--emerald-50);
+    }
+
+    .item-row.status-review {
+      border-color: #fca5a5;
+      background: var(--crimson-50);
+    }
+
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .item-q {
+      flex: 1;
+      min-width: 240px;
+      font-size: 16px;
+      color: var(--slate-900);
+    }
+
+    .q-num {
+      display: inline-block;
+      min-width: 26px;
+      font-weight: 700;
+      color: var(--indigo-700);
+    }
+
+    .underlined {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .grade-controls {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .grade-btn {
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--slate-300);
+      background: var(--white);
+      color: var(--slate-700);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .grade-btn:hover { background: var(--slate-100); }
+
+    .grade-btn.active-correct {
+      background: var(--emerald-600);
+      color: var(--white);
+      border-color: var(--emerald-700);
+    }
+
+    .grade-btn.active-review {
+      background: var(--crimson-600);
+      color: var(--white);
+      border-color: var(--crimson-700);
+    }
+
+    .answer-box {
+      margin-top: 9px;
+      padding: 9px 13px;
+      border-radius: 8px;
+      background: var(--indigo-50);
+      border-left: 4px solid var(--indigo-600);
+      font-size: 15.5px;
+    }
+
+    .answer-label {
+      font-weight: 700;
+      color: var(--indigo-700);
+      margin-right: 6px;
+    }
+
+    .answer-val {
+      font-weight: 700;
+      color: var(--crimson-700);
+    }
+
+    .answer-masked {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--slate-100);
+      border-left-color: var(--slate-500);
+    }
+
+    .thai-note {
+      margin-top: 7px;
+      padding: 7px 11px;
+      border-radius: 7px;
+      background: var(--gold-50);
+      border: 1px solid var(--gold-100);
+      font-size: 14.5px;
+      color: #78350f;
+    }
+
+    .thai-hidden .thai-note {
+      display: none !important;
+    }
+
+    /* Letter Boxes for Lesson 18 Vocab */
+    .letter-grid-wrap {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .letter-word {
+      display: inline-flex;
+      gap: 3px;
+    }
+
+    .letter-cell {
+      width: 26px;
+      height: 28px;
+      border: 1.5px solid var(--navy-800);
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 15px;
+      background: var(--white);
+      color: var(--crimson-700);
+    }
+
+    .letter-cell.shaded {
+      background: var(--gold-500);
+      color: var(--white);
+      border-color: var(--gold-600);
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+    }
+
+    /* Word Bank & Matching Chips */
+    .word-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+
+    .bank-chip {
+      background: var(--white);
+      border: 1px solid var(--indigo-100);
+      color: var(--navy-900);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+
+    /* Academic Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 8px;
+      border-radius: 8px;
+      border: 1px solid var(--slate-300);
+    }
+
+    table.academic-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      background: var(--white);
+    }
+
+    table.academic-table th {
+      background: var(--navy-900);
+      color: var(--white);
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--navy-800);
+      font-weight: 700;
+    }
+
+    table.academic-table td {
+      padding: 10px 12px;
+      border: 1px solid var(--slate-200);
+      vertical-align: middle;
+    }
+
+    table.academic-table tr:nth-child(even) td {
+      background: var(--slate-50);
+    }
+
+    .check-cell {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--crimson-600);
+    }
+
+    .mcq-options {
+      margin-top: 6px;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-size: 15px;
+      color: var(--slate-700);
+    }
+
+    .mcq-opt.is-correct-opt {
+      color: var(--emerald-700);
+      font-weight: 700;
+    }
+
+    /* Visual Diagram Cards */
+    .diagram-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-top: 4px solid var(--gold-500);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .diagram-title {
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 4px;
+    }
+
+    .diagram-caption {
+      font-size: 14px;
+      color: var(--slate-600);
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+
+    .svg-box {
+      width: 100%;
+      overflow-x: auto;
+      text-align: center;
+    }
+
+    .svg-box svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Overview Grid */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .overview-lesson-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-top: 4px solid var(--indigo-600);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .overview-lesson-card h3 {
+      font-size: 18px;
+      color: var(--navy-900);
+      margin-bottom: 4px;
+    }
+
+    .overview-lesson-card p {
+      font-size: 14.5px;
+      color: var(--slate-600);
+    }
+
+    /* Glossary Search */
+    .glossary-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      align-items: center;
+    }
+
+    /* Modal & Toast */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      max-width: 440px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: var(--shadow-lg);
+      border-top: 4px solid var(--crimson-600);
+    }
+
+    .modal-box h3 {
+      font-size: 20px;
+      color: var(--navy-900);
+      margin-bottom: 8px;
+    }
+
+    .modal-box p {
+      font-size: 15px;
+      color: var(--slate-700);
+      margin-bottom: 18px;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--navy-950);
+      color: var(--white);
+      border-left: 4px solid var(--gold-500);
+      padding: 11px 16px;
+      border-radius: 8px;
+      box-shadow: var(--shadow-lg);
+      font-size: 14.5px;
+      z-index: 120;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .footer-note {
+      text-align: center;
+      padding: 20px 16px 32px;
+      color: var(--slate-500);
+      font-size: 13.5px;
+    }
+
+    @media print {
+      .hero-actions, .nav-tabs, .filter-bar, .grade-controls, .mode-controls, .btn, .toast, .modal-backdrop {
+        display: none !important;
+      }
+      body { background: #ffffff; font-size: 12pt; }
+      .section-card, .diagram-card, .dashboard-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-header">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="school-badge">
+            <span>Chalermkwansatree School, Phitsanulok • SMBP 3.4 (Grade 9)</span>
+          </div>
+          <h1 class="hero-title">NeoScience Level 3 — Module 4 (Lessons 18–22) Workbook Answer Keys</h1>
+          <p class="hero-subtitle">Interactive Bilingual Self-Grading Companion (Pages 99–108) • Space Exploration &amp; Stellar Astronomy</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-gold" id="btnExportWord" type="button">Download Word Grading Report (.doc)</button>
+          <button class="btn btn-outline-light" id="btnPrint" type="button">Print / Save PDF</button>
+          <button class="btn btn-outline-light" id="btnResetAll" type="button">Reset Progress</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Live Self-Grading Dashboard -->
+    <section class="dashboard-card" aria-label="Self-Grading Dashboard">
+      <div class="student-inputs">
+        <div class="input-group">
+          <label for="studentName" style="font-weight:700; font-size:14.5px; color:var(--navy-900);">Student Name:</label>
+          <input id="studentName" class="field-input" type="text" placeholder="e.g., Pimchaya B." />
+          <label for="studentNo" style="font-weight:700; font-size:14.5px; color:var(--navy-900);">No.:</label>
+          <input id="studentNo" class="field-input" type="text" placeholder="e.g., 14" style="min-width:74px; width:82px;" />
+          <span style="font-size:14px; font-weight:700; color:var(--indigo-700); background:var(--indigo-50); padding:5px 10px; border-radius:6px;">Class: M.3/4 (SMBP 3.4)</span>
+        </div>
+        <div class="mode-controls">
+          <button id="toggleSelfTest" class="toggle-pill" type="button">Self-Test Mode: OFF</button>
+          <button id="toggleThai" class="toggle-pill active-gold" type="button">Thai Bilingual Hints (ภาษาไทย): ON</button>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="stat-box">
+          <div class="stat-label">Self-Graded Score</div>
+          <div class="stat-value" id="statScore">0 / 104</div>
+          <div class="stat-sub">Correct answers marked ✓</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Workbook Checked</div>
+          <div class="stat-value" id="statChecked">0 / 104</div>
+          <div class="progress-track"><div class="progress-fill" id="overallProgressBar"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Accuracy Rate</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+          <div class="stat-sub">Among checked items</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Flagged for Review (✗)</div>
+          <div class="stat-value" id="statReview" style="color:var(--crimson-700);">0</div>
+          <div class="stat-sub">Items to correct in workbook</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs" id="navTabs" aria-label="Lesson Navigation"></nav>
+
+    <!-- Main Dynamic Content -->
+    <div id="appContent"></div>
+  </main>
+
+  <footer class="footer-note">
+    NeoScience Level 3 (Grade 9, SMBP 3.4) • Module 4, Lessons 18–22 Workbook Answer Keys (pp. 99–108) • Prepared for Chalermkwansatree School Bilingual Science Students
+  </footer>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <h3 id="modalTitle">Reset Self-Grading Progress?</h3>
+      <p id="modalMsg">This will clear all checkmarks (✓) and review flags (✗) you have recorded. Your student name will remain saved.</p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" id="modalCancel" type="button">Cancel</button>
+        <button class="btn btn-crimson" id="modalConfirm" type="button">Yes, Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // =========================================================================
+    // GROUNDED WORKBOOK DATA: NeoScience Level 3, Module 4, Lessons 18–22
+    // Verified 100% from official answer key pages 99–108 (1.png – 10.png)
+    // =========================================================================
+    const LESSONS = [
+      {
+        id: "L18",
+        code: "Mo4-L18",
+        pages: "Pages 99–100",
+        title: "How Do Humans Travel in Space?",
+        thaiTitle: "มนุษย์เดินทางในอวกาศได้อย่างไร?",
+        summary: "Space transportation vehicles (rockets, artificial satellites, space probes, flybys, orbiters, landers), EMU suits, spacecraft life-support systems, and orbital gravity.",
+        diagramType: "L18",
+        sections: [
+          {
+            id: "L18-S1",
+            title: "Mo4-L18: Vocabulary Review",
+            page: "Page 99",
+            direction: "Write the correct term in the boxes to the right of each clue. Then unscramble the letters from the shaded boxes to spell a sixth term.",
+            type: "letterbox",
+            items: [
+              {
+                id: "L18-V1",
+                num: "1.",
+                prompt: "person who travels into space",
+                answer: "astronaut",
+                boxes: [{ word: "ASTRONAUT", shaded: [5, 7] }],
+                thai: "นักบินอวกาศ (astronaut) — ช่องแรเงาคือตัว N และ U"
+              },
+              {
+                id: "L18-V2",
+                num: "2.",
+                prompt: "to send something from one person, place, or thing to another",
+                answer: "transmit",
+                boxes: [{ word: "TRANSMIT", shaded: [4, 6] }],
+                thai: "ส่งสัญญาณ/ถ่ายทอด (transmit) — ช่องแรเงาคือตัว S และ I"
+              },
+              {
+                id: "L18-V3",
+                num: "3.",
+                prompt: "human-made object placed in orbit around a body in space",
+                answer: "artificial satellite",
+                boxes: [{ word: "ARTIFICIAL", shaded: [] }, { word: "SATELLITE", shaded: [2] }],
+                thai: "ดาวเทียมประดิษฐ์ (artificial satellite) — ช่องแรเงาคือตัว T"
+              },
+              {
+                id: "L18-V4",
+                num: "4.",
+                prompt: "uncrewed vehicle that travels to and obtains information about objects in space",
+                answer: "space probe",
+                boxes: [{ word: "SPACE", shaded: [] }, { word: "PROBE", shaded: [0] }],
+                thai: "ยานสำรวจอวกาศแบบไร้มนุษย์ (space probe) — ช่องแรเงาคือตัว P"
+              },
+              {
+                id: "L18-V5",
+                num: "5.",
+                prompt: "vehicle propelled by the exhaust made from burning fuel",
+                answer: "rocket",
+                boxes: [{ word: "ROCKET", shaded: [3] }],
+                thai: "จรวด (rocket) — ช่องแรเงาคือตัว K"
+              },
+              {
+                id: "L18-V6",
+                num: "6.",
+                prompt: "When they are unscrambled, the letters of the shaded boxes (N, U, S, I, T, P, K) spell __________, which identifies each of a series of satellites launched into space by the former Soviet Union.",
+                answer: "Sputnik",
+                boxes: [{ word: "SPUTNIK", shaded: [0, 1, 2, 3, 4, 5, 6] }],
+                thai: "สปุตนิก (Sputnik) — ดาวเทียมประดิษฐ์ดวงแรกของโลกที่ปล่อยโดยสหภาพโซเวียตในปี ค.ศ. 1957"
+              }
+            ]
+          },
+          {
+            id: "L18-S2",
+            title: "Mo4-L18: Key Concept Organizer (True / False & Correction)",
+            page: "Page 99",
+            direction: "On the line before each statement, write T if the statement is true or F if the statement is false. If the statement is false, change the underlined word(s) to make it true.",
+            type: "tf",
+            items: [
+              {
+                id: "L18-TF1",
+                num: "1.",
+                promptHtml: "Astronauts must rely on their <span class='underlined'>spacecraft</span> and spacesuits to shield them from dangerous solar radiation and solar particles.",
+                tf: "T",
+                correction: "No change needed (True)",
+                thai: "จริง (T) — ยานอวกาศและชุดอวกาศช่วยป้องกันรังสีและอนุภาคอันตรายจากดวงอาทิตย์"
+              },
+              {
+                id: "L18-TF2",
+                num: "2.",
+                promptHtml: "Outside Earth's atmosphere, there <span class='underlined'>is</span> enough oxygen for humans to survive.",
+                tf: "F",
+                correction: "is not",
+                thai: "เท็จ (F) — นอกชั้นบรรยากาศโลก 'ไม่มี' (is not) ออกซิเจนเพียงพอให้มนุษย์ดำรงชีวิตได้"
+              },
+              {
+                id: "L18-TF3",
+                num: "3.",
+                promptHtml: "Air circulation systems inside spacecraft supply <span class='underlined'>carbon dioxide</span> and keep <span class='underlined'>oxygen</span>, which people breathe out, from accumulating.",
+                tf: "F",
+                correction: "oxygen; carbon dioxide",
+                thai: "เท็จ (F) — ระบบหมุนเวียนอากาศต้องจ่าย 'ออกซิเจน' (oxygen) และกำจัด 'คาร์บอนไดออกไซด์' (carbon dioxide) ที่หายใจออกมา"
+              },
+              {
+                id: "L18-TF4",
+                num: "4.",
+                promptHtml: "The air humans breathe on Earth is a mixture of <span class='underlined'>nitrogen</span> and oxygen.",
+                tf: "T",
+                correction: "No change needed (True)",
+                thai: "จริง (T) — อากาศบนโลกประกอบด้วยไนโตรเจน (~78%) และออกซิเจน (~21%)"
+              },
+              {
+                id: "L18-TF5",
+                num: "5.",
+                promptHtml: "For short trips into space, spacecraft carry tanks of oxygen and <span class='underlined'>carbon dioxide</span>, which are mixed into the proper proportions on board.",
+                tf: "F",
+                correction: "nitrogen",
+                thai: "เท็จ (F) — สำหรับภารกิจระยะสั้น ยานจะบรรทุกถังออกซิเจนและ 'ไนโตรเจน' (nitrogen) เพื่อผสมในสัดส่วนที่เหมาะสม"
+              },
+              {
+                id: "L18-TF6",
+                num: "6.",
+                promptHtml: "For long trips into space, oxygen is supplied by passing an electric current through <span class='underlined'>air</span>.",
+                tf: "F",
+                correction: "water",
+                thai: "เท็จ (F) — สำหรับภารกิจระยะยาว ผลิตออกซิเจนโดยการแยก 'น้ำ' ด้วยไฟฟ้า (electrolysis of water: 2H₂O → 2H₂ + O₂)"
+              },
+              {
+                id: "L18-TF7",
+                num: "7.",
+                promptHtml: "In most places in the solar system, <span class='underlined'>pressure</span> is much lower than the <span class='underlined'>pressure</span> humans experience on Earth.",
+                tf: "T",
+                correction: "No change needed (True)",
+                thai: "จริง (T) — ความดันบรรยากาศในอวกาศส่วนใหญ่ต่ำกว่าบนโลกมาก จึงต้องใช้ชุดปรับความดัน"
+              },
+              {
+                id: "L18-TF8",
+                num: "8.",
+                promptHtml: "Astronauts in orbit around Earth are subjected to almost the same <span class='underlined'>gravity</span> as they are on Earth's surface.",
+                tf: "T",
+                correction: "No change needed (True)",
+                thai: "จริง (T) — แรงโน้มถ่วงในวงโคจรระดับต่ำยังใกล้เคียงผิวโลก (~90%) แต่ที่นักบินลอยตัวได้เป็นเพราะอยู่ในสภาพตกอย่างอิสระ (free fall)"
+              }
+            ]
+          },
+          {
+            id: "L18-S3",
+            title: "Mo4-L18: Key Concept Check (Group Discussion Q&A)",
+            page: "Page 100",
+            direction: "In a small group, discuss space transportation systems. Then on the lines provided, write three questions and answers about space transportation systems. (Model answers shown — equivalent accurate student Q&As earn full credit.)",
+            type: "qa",
+            items: [
+              {
+                id: "L18-QA1",
+                num: "1.",
+                question: "What technology allows humans to travel and explore space?",
+                answer: "Rockets, artificial satellites, space probes, and space shuttles.",
+                thai: "คำถามตัวอย่างที่ 1: เทคโนโลยีใดช่วยให้มนุษย์เดินทางและสำรวจอวกาศได้? — คำตอบ: จรวด ดาวเทียมประดิษฐ์ ยานสำรวจอวกาศ และกระสวยอวกาศ"
+              },
+              {
+                id: "L18-QA2",
+                num: "2.",
+                question: "What are the main challenges for humans living in space?",
+                answer: "Providing a life-support environment (oxygen, pressure, temperature) and protection from solar radiation.",
+                thai: "คำถามตัวอย่างที่ 2: ความท้าทายหลักของการใช้ชีวิตในอวกาศคืออะไร? — คำตอบ: การจัดสภาพแวดล้อมยังชีพ (ออกซิเจน ความดัน อุณหภูมิ) และการป้องกันรังสีจากดวงอาทิตย์"
+              },
+              {
+                id: "L18-QA3",
+                num: "3.",
+                question: "Why are space probes used instead of human missions for some explorations?",
+                answer: "Probes are cheaper, safer, and can travel to objects that are very far away.",
+                thai: "คำถามตัวอย่างที่ 3: เหตุใดจึงใช้ยานสำรวจไร้มนุษย์แทนภารกิจที่มีมนุษย์? — คำตอบ: ประหยัดกว่า ปลอดภัยกว่า และเดินทางไปยังวัตถุที่อยู่ไกลมากได้"
+              }
+            ]
+          },
+          {
+            id: "L18-S4",
+            title: "Mo4-L18: Lesson Review Quiz (Completion)",
+            page: "Page 100",
+            direction: "On each line, write the term from the word bank that correctly completes each sentence. Each term is used only once.",
+            type: "completion",
+            wordBank: ["artificial satellite", "EMU suit", "flyby", "lander", "orbiter", "rocket", "space probe"],
+            items: [
+              { id: "L18-Q1", num: "1.", prompt: "An uncrewed vehicle that travels to and obtains information about objects in space is a(n) __________.", answer: "space probe", thai: "ยานสำรวจอวกาศ (space probe) — ยานไร้มนุษย์ที่เดินทางไปเก็บข้อมูลวัตถุในอวกาศ" },
+              { id: "L18-Q2", num: "2.", prompt: "A(n) __________ protects an astronaut working outside a spacecraft.", answer: "EMU suit", thai: "ชุดอวกาศ EMU (Extravehicular Mobility Unit) — ปกป้องนักบินอวกาศขณะปฏิบัติงานนอกยาน" },
+              { id: "L18-Q3", num: "3.", prompt: "A space probe that passes by objects in space without orbiting or landing is called a(n) __________.", answer: "flyby", thai: "ยานบินผ่าน (flyby) — บินผ่านวัตถุเพื่อเก็บข้อมูลโดยไม่เข้าสู่วงโคจรหรือลงจอด" },
+              { id: "L18-Q4", num: "4.", prompt: "A(n) __________ is a space probe that lands on an object's surface.", answer: "lander", thai: "ยานลงจอด (lander) — ลงจอดบนพื้นผิวของดาวเคราะห์หรือดวงจันทร์" },
+              { id: "L18-Q5", num: "5.", prompt: "A(n) __________ is any human-made object that is placed into orbit around another body in space.", answer: "artificial satellite", thai: "ดาวเทียมประดิษฐ์ (artificial satellite) — วัตถุที่มนุษย์สร้างขึ้นและส่งขึ้นโคจรรอบวัตถุอื่น" },
+              { id: "L18-Q6", num: "6.", prompt: "A vehicle that is propelled by its exhaust is a(n) __________.", answer: "rocket", thai: "จรวด (rocket) — ขับเคลื่อนด้วยแรงดันไอเสียจากการเผาไหม้เชื้อเพลิง" },
+              { id: "L18-Q7", num: "7.", prompt: "A(n) __________ is a space probe that travels to a distant object and is placed in orbit around the object.", answer: "orbiter", thai: "ยานโคจร (orbiter) — เดินทางไปยังวัตถุไกลและเข้าสู่วงโคจรรอบวัตถุนั้น" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "L19",
+        code: "Mo4-L19",
+        pages: "Pages 101–102",
+        title: "How Do Astronomers Study Stars?",
+        thaiTitle: "นักดาราศาสตร์ศึกษาดาวฤกษ์อย่างไร?",
+        summary: "Astronomical units (AU) vs. light-years, constellations (88 sky regions), Polaris, spectroscopes, starlight spectra, and apparent vs. absolute magnitude.",
+        diagramType: "L19",
+        sections: [
+          {
+            id: "L19-S1",
+            title: "Mo4-L19: Vocabulary Review",
+            page: "Page 101",
+            direction: "Explain the relationship between the terms in each pair on the lines provided. Use complete sentences.",
+            type: "qa",
+            items: [
+              {
+                id: "L19-V1",
+                num: "1.",
+                question: "astronomical unit; light-year",
+                answer: "An astronomical unit measures average distances within the solar system, while a light-year measures much larger distances to other stars and galaxies.",
+                thai: "หน่วยดาราศาสตร์ (AU) ใช้วัดระยะทางภายในระบบสุริยะ ส่วนปีแสง (light-year) ใช้วัดระยะทางที่ไกลมากไปยังดาวฤกษ์อื่นและกาแล็กซี"
+              },
+              {
+                id: "L19-V2",
+                num: "2.",
+                question: "apparent magnitude; luminosity",
+                answer: "Apparent magnitude is how bright a star appears from Earth, while luminosity is the true brightness (true energy output) of the star.",
+                thai: "โชติมาตรปรากฏ (apparent magnitude) คือความสว่างของดาวที่มองเห็นจากโลก ส่วนกำลังส่องสว่าง (luminosity) คือความสว่างที่แท้จริงของดาว"
+              }
+            ]
+          },
+          {
+            id: "L19-S2",
+            title: "Mo4-L19: Key Concept Organizer (Venn Diagram)",
+            page: "Page 101",
+            direction: "Decide whether each statement refers to apparent magnitude, absolute magnitude, or both. Complete the Venn diagram by writing the number of each statement in the correct section. Each statement is used only once.",
+            type: "venn",
+            vennId: "L19-VENN",
+            items: [
+              { id: "L19-VN1", num: "1.", prompt: "Luminosity is the true brightness of an object. It is the amount of energy a body radiates per unit of time.", answer: "Absolute Magnitude", zone: "right", thai: "อยู่ฝั่ง Absolute Magnitude — กำลังส่องสว่าง (Luminosity) คือพลังงานแท้จริงที่ดาวแผ่ออกต่อหน่วยเวลา" },
+              { id: "L19-VN2", num: "2.", prompt: "Astronomers can measure how bright stars are.", answer: "Both", zone: "both", thai: "อยู่ตรงกลาง Both — ทั้งสองมาตราส่วนใช้วัดความสว่างของดาวฤกษ์" },
+              { id: "L19-VN3", num: "3.", prompt: "The Sun is the brightest object in the sky.", answer: "Apparent Magnitude", zone: "left", thai: "อยู่ฝั่ง Apparent Magnitude — ดวงอาทิตย์ดูสว่างที่สุดบนท้องฟ้าเพราะอยู่ใกล้โลกมาก" },
+              { id: "L19-VN4", num: "4.", prompt: "depends on a star's temperature and size, not its distance from Earth", answer: "Absolute Magnitude", zone: "right", thai: "อยู่ฝั่ง Absolute Magnitude — ขึ้นอยู่กับอุณหภูมิและขนาดของดาว ไม่ขึ้นกับระยะห่างจากโลก" },
+              { id: "L19-VN5", num: "5.", prompt: "does not describe a star's actual brightness", answer: "Apparent Magnitude", zone: "left", thai: "อยู่ฝั่ง Apparent Magnitude — ไม่ได้บอกความสว่างที่แท้จริงเพราะขึ้นกับระยะห่าง" },
+              { id: "L19-VN6", num: "6.", prompt: "The brightness of a star is described using a scale with positive and negative numbers.", answer: "Apparent Magnitude", zone: "left", thai: "อยู่ฝั่ง Apparent Magnitude (ตามเฉลยแบบฝึกหัดหน้า 101) — ใช้สเกลตัวเลขบวกและลบ (ยิ่งลบน้อยยิ่งสว่างมาก)" }
+            ]
+          },
+          {
+            id: "L19-S3",
+            title: "Mo4-L19: Key Concept Check (Circle the Term)",
+            page: "Page 102",
+            direction: "Circle the term in parentheses that correctly completes each sentence.",
+            type: "circle",
+            items: [
+              { id: "L19-C1", num: "1.", prompt: "Because Earth rotates on its axis from west to east, the stars and planets in the sky appear (to move, brighter) during the course of the night.", answer: "to move", thai: "การหมุนรอบตัวเองของโลกจากตะวันตกไปตะวันออกทำให้ดาวดูเหมือน 'เคลื่อนที่' (to move) ข้ามท้องฟ้า" },
+              { id: "L19-C2", num: "2.", prompt: "The North Star, named (Sirius, Polaris), is almost directly above the North Pole.", answer: "Polaris", thai: "ดาวเหนือคือ 'Polaris' อยู่เกือบตรงกับขั้วโลกเหนือ" },
+              { id: "L19-C3", num: "3.", prompt: "The stars in a (galaxy, constellation) happen to appear close together when they are seen from Earth, but they are far apart in space.", answer: "constellation", thai: "กลุ่มดาว (constellation) ดูเหมือนอยู่ใกล้กันเมื่อมองจากโลก แต่จริง ๆ อยู่ห่างกันมากในอวกาศ" },
+              { id: "L19-C4", num: "4.", prompt: "Astronomers divide the sky into 88 (regions, solar systems), also called constellations.", answer: "regions", thai: "นักดาราศาสตร์แบ่งท้องฟ้าออกเป็น 88 บริเวณ (regions) เรียกว่ากลุ่มดาว" },
+              { id: "L19-C5", num: "5.", prompt: "A star emits a range of (magnitudes, wavelengths) called its spectrum.", answer: "wavelengths", thai: "ดาวฤกษ์แผ่คลื่นในช่วง 'ความยาวคลื่น' (wavelengths) ต่าง ๆ เรียกว่าสเปกตรัม" },
+              { id: "L19-C6", num: "6.", prompt: "Telescopes can detect visible light and other types of (radiation, wavelengths).", answer: "radiation", thai: "กล้องโทรทรรศน์ตรวจจับแสงที่มองเห็นได้และ 'รังสี' (radiation) ชนิดอื่น ๆ" },
+              { id: "L19-C7", num: "7.", prompt: "A spectroscope spreads light into different (elements, wavelengths).", answer: "wavelengths", thai: "สเปกโตรสโคปแยกแสงออกเป็น 'ความยาวคลื่น' (wavelengths) ต่าง ๆ" },
+              { id: "L19-C8", num: "8.", prompt: "Astronomers can analyze the elements that make up a star by passing its light through a (spectroscope, telescope).", answer: "spectroscope", thai: "ใช้ 'spectroscope' วิเคราะห์ธาตุที่เป็นองค์ประกอบของดาวจากแถบสเปกตรัม" }
+            ]
+          },
+          {
+            id: "L19-S4",
+            title: "Mo4-L19: Lesson Review Quiz (Multiple Choice)",
+            page: "Page 102",
+            direction: "On the line before each question or statement, write the letter of the correct answer. (Numbered 6–10 in the workbook.)",
+            type: "mcq",
+            items: [
+              { id: "L19-Q6", num: "6.", prompt: "What do astronomers use to divide the sky into regions?", options: ["A. star spectra", "B. constellations", "C. astronomical units"], answer: "B", answerText: "B. constellations", thai: "ตอบ B — กลุ่มดาว (constellations) ใช้แบ่งท้องฟ้าออกเป็น 88 เขต" },
+              { id: "L19-Q7", num: "7.", prompt: "Star light provides information about the star's", options: ["A. age.", "B. speed.", "C. temperature."], answer: "C", answerText: "C. temperature.", thai: "ตอบ C — แสงและสีของดาวบ่งบอก 'อุณหภูมิ' (temperature) ผิวของดาว" },
+              { id: "L19-Q8", num: "8.", prompt: "What would astronomers use to measure the distance between the Sun and the star Proxima Centauri?", options: ["A. light-years", "B. astronomical units", "C. apparent magnitudes"], answer: "A", answerText: "A. light-years", thai: "ตอบ A — ระยะทางระหว่างดาวฤกษ์ (นอกระบบสุริยะ) ใช้หน่วย 'ปีแสง' (light-years)" },
+              { id: "L19-Q9", num: "9.", prompt: "A star's luminosity does NOT depend on the star's", options: ["A. size.", "B. temperature.", "C. apparent magnitude."], answer: "C", answerText: "C. apparent magnitude.", thai: "ตอบ C — กำลังส่องสว่าง (luminosity) ขึ้นกับขนาดและอุณหภูมิ ไม่ได้ขึ้นกับโชติมาตรปรากฏ" },
+              { id: "L19-Q10", num: "10.", prompt: "Astronomers measure how far an object is from Earth by using angles created by", options: ["A. spectra.", "B. parallax.", "C. astronomical units."], answer: "B", answerText: "B. parallax.", thai: "ตอบ B — ใช้มุมจากปรากฏการณ์ 'พารัลแลกซ์' (parallax) คำนวณระยะทางของดาวใกล้เคียง" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "L20",
+        code: "Mo4-L20",
+        pages: "Pages 103–104",
+        title: "How to Measure the Brightness of the Stars?",
+        thaiTitle: "การวัดความสว่างของดาวฤกษ์ทำได้อย่างไร?",
+        summary: "Stellar parallax, spectroscopes & electromagnetic spectrum, Hipparchus's magnitude scale, apparent vs. absolute magnitude, AU, and light-years.",
+        diagramType: "L20",
+        sections: [
+          {
+            id: "L20-S1",
+            title: "Mo4-L20: Vocabulary Review",
+            page: "Page 103",
+            direction: "Explain the relationship between the terms in each pair on the lines provided. Use complete sentences.",
+            type: "qa",
+            items: [
+              {
+                id: "L20-V1",
+                num: "1.",
+                question: "parallax; apparent",
+                answer: "Parallax is the apparent change in an object's position when viewed from two different points. It is used to calculate the distance of stars, which along with luminosity determines their apparent magnitude—how bright they appear from Earth.",
+                thai: "พารัลแลกซ์ (parallax) คือการเปลี่ยนตำแหน่งปรากฏของวัตถุเมื่อมองจาก 2 จุด ใช้คำนวณระยะทางของดาว ซึ่งเมื่อรวมกับกำลังส่องสว่างจะกำหนดโชติมาตรปรากฏ (apparent magnitude)"
+              },
+              {
+                id: "L20-V2",
+                num: "2.",
+                question: "spectroscope; electromagnetic spectrum",
+                answer: "A spectroscope is an instrument that spreads light into its different wavelengths. This allows astronomers to study the visible portion of the electromagnetic spectrum to determine a star's temperature and composition.",
+                thai: "สเปกโตรสโคปแยกแสงออกเป็นความยาวคลื่นต่าง ๆ ทำให้นักดาราศาสตร์ศึกษาช่วงแสงที่ตามองเห็นของสเปกตรัมแม่เหล็กไฟฟ้าเพื่อหาอุณหภูมิและองค์ประกอบของดาว"
+              }
+            ]
+          },
+          {
+            id: "L20-S2",
+            title: "Mo4-L20: Key Concept Organizer (Venn Diagram)",
+            page: "Page 103",
+            direction: "Decide whether each statement refers to apparent magnitude, absolute magnitude, or both. Complete the Venn diagram by writing the number of each statement in the correct section. Each statement is used only once.",
+            type: "venn",
+            vennId: "L20-VENN",
+            items: [
+              { id: "L20-VN1", num: "1.", prompt: "On a star magnitude scale, stars with higher numbers are less bright.", answer: "Both", zone: "both", thai: "อยู่ตรงกลาง Both — ทั้งโชติมาตรปรากฏและโชติมาตรสัมบูรณ์ ยิ่งตัวเลขสูง ดาวยิ่งสว่างน้อย" },
+              { id: "L20-VN2", num: "2.", prompt: "can be calculated from a star's distance and apparent magnitude", answer: "Absolute Magnitude", zone: "right", thai: "อยู่ฝั่ง Absolute Magnitude — คำนวณได้จากระยะห่างและโชติมาตรปรากฏ" },
+              { id: "L20-VN3", num: "3.", prompt: "depends on a star's distance from Earth", answer: "Apparent Magnitude", zone: "left", thai: "อยู่ฝั่ง Apparent Magnitude — ความสว่างที่มองเห็นขึ้นอยู่กับระยะห่างจากโลก" },
+              { id: "L20-VN4", num: "4.", prompt: "originally described by the Greek astronomer Hipparchus", answer: "Apparent Magnitude", zone: "left", thai: "อยู่ฝั่ง Apparent Magnitude — คิดค้นครั้งแรกโดยนักดาราศาสตร์ชาวกรีก ฮิปปาร์คัส (Hipparchus)" },
+              { id: "L20-VN5", num: "5.", prompt: "The lower a star's absolute magnitude is, the higher its luminosity will be.", answer: "Absolute Magnitude", zone: "right", thai: "อยู่ฝั่ง Absolute Magnitude — ค่าโชติมาตรสัมบูรณ์ยิ่งต่ำ (ติดลบมาก) กำลังส่องสว่างยิ่งสูง" },
+              { id: "L20-VN6", num: "6.", prompt: "brightness as seen by an observer on Earth", answer: "Apparent Magnitude", zone: "left", thai: "อยู่ฝั่ง Apparent Magnitude — ความสว่างตามที่ผู้สังเกตบนโลกมองเห็น" }
+            ]
+          },
+          {
+            id: "L20-S3",
+            title: "Mo4-L20: Key Concept Check (Circle the Term)",
+            page: "Page 104",
+            direction: "Circle the term in parentheses that correctly completes each sentence.",
+            type: "circle",
+            items: [
+              { id: "L20-C1", num: "1.", prompt: "Different types of (planets, stars) emit electromagnetic radiation with different wavelengths.", answer: "stars", thai: "ดาวฤกษ์ (stars) ชนิดต่าง ๆ แผ่รังสีแม่เหล็กไฟฟ้าในความยาวคลื่นที่แตกต่างกัน" },
+              { id: "L20-C2", num: "2.", prompt: "A stationary object might appear to change (luminosity, position) when it is viewed from two different points.", answer: "position", thai: "วัตถุที่อยู่นิ่งอาจดูเหมือนเปลี่ยน 'ตำแหน่ง' (position) เมื่อมองจากจุดสังเกต 2 จุด" },
+              { id: "L20-C3", num: "3.", prompt: "(Parallax, Luminosity) is the apparent change in an object's position caused by looking at it from two different points.", answer: "Parallax", thai: "พารัลแลกซ์ (Parallax) คือการเปลี่ยนตำแหน่งปรากฏเมื่อมองจากสองตำแหน่ง" },
+              { id: "L20-C4", num: "4.", prompt: "Astronomical units are convenient to use in the solar system because distances easily can be compared to the distance between Earth and the (Sun, Moon).", answer: "Sun", thai: "1 AU คือระยะทางเฉลี่ยระหว่างโลกกับ 'ดวงอาทิตย์' (Sun)" },
+              { id: "L20-C5", num: "5.", prompt: "Light-years measure distances to objects that are (outside, within) the solar system.", answer: "outside", thai: "ปีแสงใช้วัดระยะทางไปยังวัตถุที่อยู่ 'นอก' (outside) ระบบสุริยะ" },
+              { id: "L20-C6", num: "6.", prompt: "The brightness of an object as seen from Earth is its (absolute, apparent) magnitude.", answer: "apparent", thai: "ความสว่างที่เห็นจากโลกคือโชติมาตร 'ปรากฏ' (apparent)" },
+              { id: "L20-C7", num: "7.", prompt: "(Luminosity, Parallax) is the true brightness of an object.", answer: "Luminosity", thai: "กำลังส่องสว่าง (Luminosity) คือความสว่างที่แท้จริงของวัตถุ" }
+            ]
+          },
+          {
+            id: "L20-S4",
+            title: "Mo4-L20: Lesson Review Quiz (Matching)",
+            page: "Page 104",
+            direction: "On the line before each definition, write the letter of the term that matches it correctly. Each term is used only once.",
+            type: "matching",
+            wordBank: ["A. apparent magnitude", "B. astronomical unit", "C. light-year", "D. luminosity", "E. spectroscope"],
+            items: [
+              { id: "L20-M1", num: "1.", prompt: "the true brightness of an object in space", answer: "D", answerText: "D. luminosity", thai: "D — กำลังส่องสว่าง (ความสว่างที่แท้จริง)" },
+              { id: "L20-M2", num: "2.", prompt: "the brightness of an object as seen from Earth", answer: "A", answerText: "A. apparent magnitude", thai: "A — โชติมาตรปรากฏ (ความสว่างที่เห็นจากโลก)" },
+              { id: "L20-M3", num: "3.", prompt: "divides light into different wavelengths", answer: "E", answerText: "E. spectroscope", thai: "E — สเปกโตรสโคป (แยกแสงเป็นความยาวคลื่น)" },
+              { id: "L20-M4", num: "4.", prompt: "average distance between Earth and the Sun", answer: "B", answerText: "B. astronomical unit", thai: "B — หน่วยดาราศาสตร์ (ระยะเฉลี่ยโลก–ดวงอาทิตย์)" },
+              { id: "L20-M5", num: "5.", prompt: "the distance light travels in one year", answer: "C", answerText: "C. light-year", thai: "C — ปีแสง (ระยะทางที่แสงเดินทางใน 1 ปี)" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "L21",
+        code: "Mo4-L21",
+        pages: "Pages 105–106",
+        title: "The Composition and Structure of Stars",
+        thaiTitle: "องค์ประกอบและโครงสร้างของดาวฤกษ์",
+        summary: "Nuclear fusion in stellar cores, interior layers (core, radiative zone, convection zone), atmospheric layers (photosphere, chromosphere, corona), and short-term solar activity.",
+        diagramType: "L21",
+        sections: [
+          {
+            id: "L21-S1",
+            title: "Mo4-L21: Vocabulary Review (Matching)",
+            page: "Page 105",
+            direction: "On the line before each definition, write the letter of the term that matches it correctly. Each term is used only once.",
+            type: "matching",
+            wordBank: [
+              "A. nuclear fusion", "B. stellar composition", "C. star", "D. radiative zone",
+              "E. convection zone", "F. photosphere", "G. chromosphere", "H. corona",
+              "I. sunspots", "J. solar flares", "K. solar wind", "L. binary star system"
+            ],
+            items: [
+              { id: "L21-V1", num: "1.", prompt: "two stars that orbit each other", answer: "L", answerText: "L. binary star system", thai: "L — ระบบดาวคู่ (binary star system)" },
+              { id: "L21-V2", num: "2.", prompt: "apparent surface of a star", answer: "F", answerText: "F. photosphere", thai: "F — โฟโตสเฟียร์ (ผิวปรากฏของดวงอาทิตย์)" },
+              { id: "L21-V3", num: "3.", prompt: "charged particles that stream away from the Sun", answer: "K", answerText: "K. solar wind", thai: "K — ลมสุริยะ (อนุภาคมีประจุที่พุ่งออกจากดวงอาทิตย์)" },
+              { id: "L21-V4", num: "4.", prompt: "large ball of gas held together by gravity with an extremely hot core", answer: "C", answerText: "C. star", thai: "C — ดาวฤกษ์ (ก้อนแก๊สขนาดใหญ่ที่ยึดกันด้วยแรงโน้มถ่วงและมีแกนกลางร้อนจัด)" },
+              { id: "L21-V5", num: "5.", prompt: "zone above the radiative zone in which hot gas moves toward the surface", answer: "E", answerText: "E. convection zone", thai: "E — เขตพาความร้อน (convection zone)" },
+              { id: "L21-V6", num: "6.", prompt: "wide outermost layer of a star's atmosphere", answer: "H", answerText: "H. corona", thai: "H — โคโรนา (ชั้นบรรยากาศนอกสุดของดาวฤกษ์)" }
+            ]
+          },
+          {
+            id: "L21-S2",
+            title: "Mo4-L21: Key Concept Organizer (Q&A Table)",
+            page: "Page 105",
+            direction: "Answer each question or respond to each statement in the space provided.",
+            type: "qa",
+            items: [
+              {
+                id: "L21-QA1",
+                num: "1.",
+                question: "Explain how nuclear fusion causes a star to shine.",
+                answer: "Nuclear fusion occurs in a star's core when nuclei of atoms combine to form a larger nucleus. This process releases a massive amount of energy that travels through the star and radiates into space, making it shine.",
+                thai: "ปฏิกิริยานิวเคลียร์ฟิวชันเกิดในแกนกลางของดาวเมื่อนิวเคลียสของอะตอมรวมตัวเป็นนิวเคลียสที่ใหญ่ขึ้น ปลดปล่อยพลังงานมหาศาลที่เดินทางผ่านชั้นต่าง ๆ และแผ่ออกสู่อวกาศทำให้ดาวส่องแสง"
+              },
+              {
+                id: "L21-QA2",
+                num: "2.",
+                question: "What are the three layers of the Sun's atmosphere? Which layer is most visible from Earth?",
+                answer: "The three layers are the photosphere, the chromosphere, and the corona. The photosphere is the apparent surface and is the layer most visible from Earth.",
+                thai: "ชั้นบรรยากาศดวงอาทิตย์ 3 ชั้น ได้แก่ โฟโตสเฟียร์ โครโมสเฟียร์ และโคโรนา โดย 'โฟโตสเฟียร์' เป็นชั้นที่มองเห็นได้ชัดที่สุดจากโลก"
+              },
+              {
+                id: "L21-QA3",
+                num: "3.",
+                question: "Describe five types of solar activity that occur over short periods of time. Which one extends to the edge of the solar system?",
+                answer: "Activities include sunspots, prominences, flares, and coronal mass ejections. The solar wind is the feature created by charged particles that stream continually away from the Sun to the edge of the solar system.",
+                thai: "กิจกรรมสุริยะระยะสั้น 5 อย่าง ได้แก่ จุดมืดดวงอาทิตย์ พวยแก๊ส การลุกจ้า การพ่นมวลโคโรนา และ 'ลมสุริยะ' (solar wind) ซึ่งแผ่ไกลไปจนถึงขอบระบบสุริยะ"
+              }
+            ]
+          },
+          {
+            id: "L21-S3",
+            title: "Mo4-L21: Key Concept Check (Changing Features of the Sun)",
+            page: "Page 106",
+            direction: "Put a check mark in the column that each feature describes.",
+            type: "matrix",
+            columns: ["Sunspots", "Prominences and Flares", "Coronal Mass Ejections", "The Solar Wind"],
+            items: [
+              { id: "L21-MX1", num: "1.", prompt: "Huge bubbles of gas are ejected from the corona.", checked: [2], answer: "Coronal Mass Ejections", thai: "การพ่นมวลโคโรนา (CME) — ฟองแก๊สขนาดมหึมาที่ถูกพ่นออกจากชั้นโคโรนา" },
+              { id: "L21-MX2", num: "2.", prompt: "created by charged particles that stream continually away from the Sun", checked: [3], answer: "The Solar Wind", thai: "ลมสุริยะ (The Solar Wind) — กระแสอนุภาคมีประจุที่ไหลออกจากดวงอาทิตย์อย่างต่อเนื่อง" },
+              { id: "L21-MX3", num: "3.", prompt: "regions of strong magnetic activity that appear as dark blotches on the Sun", checked: [0], answer: "Sunspots", thai: "จุดมืดดวงอาทิตย์ (Sunspots) — บริเวณสนามแม่เหล็กเข้มที่เห็นเป็นจุดคล้ำ" },
+              { id: "L21-MX4", num: "4.", prompt: "sudden increases in brightness found near sunspots or prominences", checked: [1], answer: "Prominences and Flares", thai: "การลุกจ้า (Flares) — ความสว่างเพิ่มขึ้นอย่างฉับพลันใกล้จุดมืดหรือพวยแก๊ส" },
+              { id: "L21-MX5", num: "5.", prompt: "Reduced surface temperature creates areas that are darker than the surrounding material.", checked: [0], answer: "Sunspots", thai: "จุดมืดดวงอาทิตย์ (Sunspots) — อุณหภูมิผิวต่ำกว่าบริเวณรอบข้างจึงดูมืดกว่า" }
+            ]
+          },
+          {
+            id: "L21-S4",
+            title: "Mo4-L21: Lesson Review Quiz (Multiple Choice)",
+            page: "Page 106",
+            direction: "On the line before each question or statement, write the letter of the correct answer.",
+            type: "mcq",
+            items: [
+              { id: "L21-Q1", num: "1.", prompt: "Stars shine because", options: ["A. fusion takes place in their cores.", "B. their coronas reflect most visible light.", "C. they spend most of their time on the main sequence."], answer: "A", answerText: "A. fusion takes place in their cores.", thai: "ตอบ A — ดาวฤกษ์ส่องแสงเพราะเกิดปฏิกิริยาฟิวชันในแกนกลาง" },
+              { id: "L21-Q2", num: "2.", prompt: "Which group represents the interior layers of a star?", options: ["A. radiative zone, corona, photosphere", "B. core, radiative zone, convection zone", "C. chromosphere, convection zone, radiative zone"], answer: "B", answerText: "B. core, radiative zone, convection zone", thai: "ตอบ B — ชั้นภายในของดาว ได้แก่ แกนกลาง เขตแผ่รังสี และเขตพาความร้อน" },
+              { id: "L21-Q3", num: "3.", prompt: "Which features of the Sun change over short periods of time?", options: ["A. sunspots", "B. globular clusters.", "C. convection zone particles"], answer: "A", answerText: "A. sunspots", thai: "ตอบ A — จุดมืดดวงอาทิตย์ (sunspots) เปลี่ยนแปลงในช่วงเวลาสั้น" },
+              { id: "L21-Q4", num: "4.", prompt: "The Hertzsprung-Russell diagram plots the", options: ["A. layers and energy output of stars.", "B. fusion rate and age of bright stars.", "C. luminosity and temperature of stars."], answer: "C", answerText: "C. luminosity and temperature of stars.", thai: "ตอบ C — แผนภาพ H–R แสดงความสัมพันธ์ระหว่างกำลังส่องสว่าง (luminosity) กับอุณหภูมิ (temperature)" },
+              { id: "L21-Q5", num: "5.", prompt: "Which star is the hottest?", options: ["A. a white dwarf", "B. a red supergiant", "C. a blue main sequence star"], answer: "C", answerText: "C. a blue main sequence star", thai: "ตอบ C — ดาวแถบลำดับหลักสีน้ำเงิน (blue main sequence star) มีอุณหภูมิผิวร้อนที่สุด" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "L22",
+        code: "Mo4-L22",
+        pages: "Pages 107–108",
+        title: "How Do Scientists Classify Stars?",
+        thaiTitle: "นักวิทยาศาสตร์จำแนกประเภทดาวฤกษ์อย่างไร?",
+        summary: "Star color, surface temperature, and mass relationships; Hertzsprung–Russell (H–R) diagram & main sequence; solar activity features and stellar layers.",
+        diagramType: "L22",
+        sections: [
+          {
+            id: "L22-S1",
+            title: "Mo4-L22: Vocabulary Review (Matching)",
+            page: "Page 107",
+            direction: "On the line before each definition, write the letter of the term that matches it correctly. Each term is used only once.",
+            type: "matching",
+            wordBank: [
+              "A. nuclear fusion", "B. stellar composition", "C. star", "D. radiative zone",
+              "E. convection zone", "F. photosphere", "G. chromosphere", "H. corona",
+              "I. sunspots", "J. solar flares", "K. solar wind", "L. binary star system"
+            ],
+            items: [
+              { id: "L22-V1", num: "1.", prompt: "shell of cooler hydrogen above a star's core", answer: "D", answerText: "D. radiative zone", thai: "D — เขตแผ่รังสี (radiative zone) ชั้นไฮโดรเจนที่เย็นกว่าอยู่เหนือแกนกลาง" },
+              { id: "L22-V2", num: "2.", prompt: "sudden increases of brightness caused by violent eruptions on the Sun", answer: "J", answerText: "J. solar flares", thai: "J — การลุกจ้า (solar flares) การปะทุรุนแรงที่ทำให้สว่างวาบขึ้นทันที" },
+              { id: "L22-V3", num: "3.", prompt: "elements, including helium and hydrogen gas, that make up a star", answer: "B", answerText: "B. stellar composition", thai: "B — องค์ประกอบของดาวฤกษ์ (stellar composition) เช่น ไฮโดรเจนและฮีเลียม" },
+              { id: "L22-V4", num: "4.", prompt: "orange-red layer above the photosphere", answer: "G", answerText: "G. chromosphere", thai: "G — โครโมสเฟียร์ (chromosphere) ชั้นสีส้มแดงเหนือโฟโตสเฟียร์" },
+              { id: "L22-V5", num: "5.", prompt: "appear as dark splotches on the Sun", answer: "I", answerText: "I. sunspots", thai: "I — จุดมืดดวงอาทิตย์ (sunspots)" },
+              { id: "L22-V6", num: "6.", prompt: "occurs when the nuclei of several atoms combine into one larger nucleus", answer: "A", answerText: "A. nuclear fusion", thai: "A — นิวเคลียร์ฟิวชัน (nuclear fusion)" }
+            ]
+          },
+          {
+            id: "L22-S2",
+            title: "Mo4-L22: Key Concept Organizer (Q&A Table)",
+            page: "Page 107",
+            direction: "Answer each question or respond to each statement in the space provided.",
+            type: "qa",
+            items: [
+              {
+                id: "L22-QA1",
+                num: "1.",
+                question: "Compare blue-white stars to red stars. How is a star's color related to its mass?",
+                answer: "Blue-white stars tend to have the most mass, followed by white, yellow, orange, and finally red stars, which have the least mass. In most stars, color is directly related to mass.",
+                thai: "ดาวสีน้ำเงิน-ขาวมีมวลมากที่สุด รองลงมาคือสีขาว เหลือง ส้ม และสีแดงมีมวลน้อยที่สุด สำหรับดาวส่วนใหญ่ สีสัมพันธ์โดยตรงกับมวล"
+              },
+              {
+                id: "L22-QA2",
+                num: "2.",
+                question: "Which two properties are related on a Hertzsprung-Russell diagram?",
+                answer: "The Hertzsprung-Russell (H-R) diagram is a graph that plots luminosity against temperature.",
+                thai: "แผนภาพเฮิร์ตสปรัง-รัสเซลล์ (H–R diagram) พล็อตความสัมพันธ์ระหว่าง 'กำลังส่องสว่าง' (luminosity) กับ 'อุณหภูมิ' (temperature)"
+              },
+              {
+                id: "L22-QA3",
+                num: "3.",
+                question: "What are the characteristics of stars on the main sequence of the Hertzsprung–Russell diagram?",
+                answer: "Most stars exist along the main sequence. For these stars, mass determines both their temperature and their luminosity.",
+                thai: "ดาวฤกษ์ส่วนใหญ่อยู่บนแถบลำดับหลัก (main sequence) ซึ่งมวลของดาวจะเป็นตัวกำหนดทั้งอุณหภูมิและกำลังส่องสว่าง"
+              }
+            ]
+          },
+          {
+            id: "L22-S3",
+            title: "Mo4-L22: Key Concept Check (Changing Features of the Sun)",
+            page: "Page 108",
+            direction: "Put a check mark in the column that each feature describes. (Note: Row 6 has TWO check marks!)",
+            type: "matrix",
+            columns: ["Sunspots", "Prominences and Flares", "Coronal Mass Ejections", "The Solar Wind"],
+            items: [
+              { id: "L22-MX1", num: "1.", prompt: "clouds of gas that make loops and jets extending into the corona", checked: [1], answer: "Prominences and Flares", thai: "พวยแก๊สและการลุกจ้า — เมฆแก๊สที่พุ่งเป็นห่วงโค้งเข้าไปในชั้นโคโรนา" },
+              { id: "L22-MX2", num: "2.", prompt: "can interact with Earth's magnetic field to cause the northern lights", checked: [3], answer: "The Solar Wind", thai: "ลมสุริยะ — ทำปฏิกิริยากับสนามแม่เหล็กโลกทำให้เกิดแสงเหนือ (Aurora)" },
+              { id: "L22-MX3", num: "3.", prompt: "violent eruptions that can last from minutes to hours", checked: [1], answer: "Prominences and Flares", thai: "พวยแก๊สและการลุกจ้า — การปะทุรุนแรงนานเป็นนาทีถึงชั่วโมง" },
+              { id: "L22-MX4", num: "4.", prompt: "much larger than flares and can last for several hours", checked: [2], answer: "Coronal Mass Ejections", thai: "การพ่นมวลโคโรนา (CME) — ขนาดใหญ่กว่าการลุกจ้ามากและกินเวลาหลายชั่วโมง" },
+              { id: "L22-MX5", num: "5.", prompt: "extends to the edge of the solar system", checked: [3], answer: "The Solar Wind", thai: "ลมสุริยะ — แผ่ขยายไปจนถึงขอบระบบสุริยะ" },
+              { id: "L22-MX6", num: "6.", prompt: "begin at or just above the photosphere", checked: [0, 1], answer: "Sunspots AND Prominences and Flares (Both checked!)", thai: "ตอบ 2 ช่อง! ทั้ง Sunspots และ Prominences and Flares เริ่มต้นที่หรือเหนือชั้นโฟโตสเฟียร์เล็กน้อย" }
+            ]
+          },
+          {
+            id: "L22-S4",
+            title: "Mo4-L22: Lesson Review Quiz (Matching)",
+            page: "Page 108",
+            direction: "On the line before each definition, write the letter of the term that matches it correctly. Each term is used only once.",
+            type: "matching",
+            wordBank: ["A. chromosphere", "B. convection zone", "C. corona", "D. photosphere", "E. radiative zone"],
+            items: [
+              { id: "L22-M1", num: "1.", prompt: "shell of hydrogen above the core", answer: "E", answerText: "E. radiative zone", thai: "E — เขตแผ่รังสี (radiative zone)" },
+              { id: "L22-M2", num: "2.", prompt: "apparent surface of a star", answer: "D", answerText: "D. photosphere", thai: "D — โฟโตสเฟียร์ (photosphere)" },
+              { id: "L22-M3", num: "3.", prompt: "orange-red layer above the photosphere", answer: "A", answerText: "A. chromosphere", thai: "A — โครโมสเฟียร์ (chromosphere)" },
+              { id: "L22-M4", num: "4.", prompt: "area where hot gases move up and cold gases move down", answer: "B", answerText: "B. convection zone", thai: "B — เขตพาความร้อน (convection zone)" },
+              { id: "L22-M5", num: "5.", prompt: "outermost layer of a star's atmosphere", answer: "C", answerText: "C. corona", thai: "C — โคโรนา (corona)" }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const GLOSSARY = [
+      { en: "Astronaut", th: "นักบินอวกาศ", lesson: "L18", def: "A person who travels into space." },
+      { en: "Artificial satellite", th: "ดาวเทียมประดิษฐ์", lesson: "L18", def: "Any human-made object placed into orbit around a body in space." },
+      { en: "EMU suit", th: "ชุดอวกาศ EMU", lesson: "L18", def: "Extravehicular Mobility Unit suit that protects an astronaut working outside a spacecraft." },
+      { en: "Space probe (Flyby / Orbiter / Lander)", th: "ยานสำรวจอวกาศ (บินผ่าน / โคจร / ลงจอด)", lesson: "L18", def: "Uncrewed vehicle that travels to and obtains information about objects in space." },
+      { en: "Rocket", th: "จรวด", lesson: "L18", def: "A vehicle propelled by the exhaust made from burning fuel." },
+      { en: "Sputnik", th: "ดาวเทียมสปุตนิก", lesson: "L18", def: "A series of artificial satellites launched by the former Soviet Union (1957)." },
+      { en: "Astronomical unit (AU)", th: "หน่วยดาราศาสตร์", lesson: "L19–20", def: "Average distance between Earth and the Sun (~150 million km); used within the solar system." },
+      { en: "Light-year (ly)", th: "ปีแสง", lesson: "L19–20", def: "The distance light travels in one year; used for distances outside the solar system." },
+      { en: "Constellation", th: "กลุ่มดาว", lesson: "L19", def: "One of 88 sky regions; stars appear close from Earth but are far apart in space." },
+      { en: "Polaris", th: "ดาวเหนือ", lesson: "L19", def: "The North Star, located almost directly above Earth's North Pole." },
+      { en: "Spectroscope", th: "สเปกโตรสโคป", lesson: "L19–20", def: "An instrument that spreads light into different wavelengths to study star temperature and composition." },
+      { en: "Parallax", th: "พารัลแลกซ์", lesson: "L19–20", def: "Apparent change in an object's position when viewed from two different points; used to measure star distance." },
+      { en: "Apparent magnitude", th: "โชติมาตรปรากฏ", lesson: "L19–20", def: "How bright a star appears from Earth; depends on distance and luminosity (originally described by Hipparchus)." },
+      { en: "Absolute magnitude", th: "โชติมาตรสัมบูรณ์", lesson: "L19–20", def: "True brightness scale depending on temperature and size (not distance); lower value = higher luminosity." },
+      { en: "Luminosity", th: "กำลังส่องสว่าง", lesson: "L19–20", def: "The true brightness of an object — the amount of energy a body radiates per unit of time." },
+      { en: "Nuclear fusion", th: "ปฏิกิริยานิวเคลียร์ฟิวชัน", lesson: "L21–22", def: "Occurs in a star's core when atomic nuclei combine into a larger nucleus, releasing massive energy." },
+      { en: "Radiative zone", th: "เขตแผ่รังสี", lesson: "L21–22", def: "Shell of cooler hydrogen above a star's core where energy moves outward by radiation." },
+      { en: "Convection zone", th: "เขตพาความร้อน", lesson: "L21–22", def: "Interior zone above the radiative zone where hot gases rise and cooler gases sink." },
+      { en: "Photosphere", th: "โฟโตสเฟียร์", lesson: "L21–22", def: "Apparent surface of a star and the atmospheric layer most visible from Earth." },
+      { en: "Chromosphere", th: "โครโมสเฟียร์", lesson: "L21–22", def: "Orange-red atmospheric layer directly above the photosphere." },
+      { en: "Corona", th: "โคโรนา", lesson: "L21–22", def: "Wide outermost layer of a star's atmosphere." },
+      { en: "Sunspots", th: "จุดมืดดวงอาทิตย์", lesson: "L21–22", def: "Regions of strong magnetic activity and reduced surface temperature appearing as dark blotches." },
+      { en: "Prominences & Solar flares", th: "พวยแก๊สและการลุกจ้า", lesson: "L21–22", def: "Loops/jets of gas extending into the corona and sudden violent increases in brightness." },
+      { en: "Coronal Mass Ejection (CME)", th: "การพ่นมวลโคโรนา", lesson: "L21–22", def: "Huge bubbles of gas ejected from the corona, much larger than flares and lasting several hours." },
+      { en: "Solar wind", th: "ลมสุริยะ", lesson: "L21–22", def: "Charged particles streaming continually away from the Sun to the edge of the solar system; causes northern lights." },
+      { en: "Hertzsprung–Russell (H–R) diagram", th: "แผนภาพเฮิร์ตสปรัง-รัสเซลล์", lesson: "L21–22", def: "Graph plotting stellar luminosity against surface temperature; most stars lie on the main sequence." }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT
+    // =========================================================================
+    const STORAGE_KEY = "smbp34_neosci_m4_l18_22_v1";
+    let state = {
+      activeTab: "OVERVIEW",
+      selfTestMode: false,
+      showThai: true,
+      filter: "all", // all | unchecked | correct | review
+      studentName: "",
+      studentNo: "",
+      grades: {},    // { itemId: 'correct' | 'review' }
+      revealed: {},  // { itemId: true } for Self-Test Mode
+      glossaryQuery: ""
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state.grades = parsed.grades || {};
+          state.studentName = parsed.studentName || "";
+          state.studentNo = parsed.studentNo || "";
+          if (typeof parsed.showThai === "boolean") state.showThai = parsed.showThai;
+        }
+      } catch (e) { /* sandbox-safe fallback */ }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          grades: state.grades,
+          studentName: state.studentName,
+          studentNo: state.studentNo,
+          showThai: state.showThai
+        }));
+      } catch (e) { /* sandbox-safe fallback */ }
+    }
+
+    function getAllItems() {
+      const list = [];
+      LESSONS.forEach(lesson => {
+        lesson.sections.forEach(sec => {
+          sec.items.forEach(item => list.push({ ...item, lessonId: lesson.id, lessonCode: lesson.code, sectionTitle: sec.title, page: sec.page }));
+        });
+      });
+      return list;
+    }
+
+    function getLessonItems(lesson) {
+      const list = [];
+      lesson.sections.forEach(sec => sec.items.forEach(i => list.push(i)));
+      return list;
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
+    }
+
+    // =========================================================================
+    // CUSTOM ACADEMIC INLINE SVG DIAGRAMS
+    // =========================================================================
+    function renderDiagramSVG(type) {
+      if (type === "L18") {
+        return `
+          <div class="diagram-card">
+            <div class="diagram-title">Figure 1. Space Transportation Vehicles &amp; Spacecraft Life-Support Architecture (Mo4-L18)</div>
+            <div class="diagram-caption">Visual cross-reference for Workbook Pages 99–100: uncrewed probes (flyby, orbiter, lander), rockets, satellites, EMU suits, and water electrolysis.</div>
+            <div class="svg-box">
+              <svg viewBox="0 0 880 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Space Exploration Vehicles and Life Support Diagram">
+                <defs>
+                  <linearGradient id="spaceBg18" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0b132b"/>
+                    <stop offset="100%" stop-color="#1e3163"/>
+                  </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="880" height="260" rx="12" fill="url(#spaceBg18)"/>
+                <!-- Stars -->
+                <circle cx="45" cy="30" r="1.5" fill="#fef3c7"/><circle cx="190" cy="22" r="1.2" fill="#fff"/>
+                <circle cx="420" cy="18" r="1.5" fill="#e0e7ff"/><circle cx="690" cy="28" r="1.3" fill="#fef3c7"/>
+                <circle cx="835" cy="40" r="1.6" fill="#fff"/>
+                <!-- Card 1: Rocket -->
+                <rect x="18" y="24" width="154" height="212" rx="10" fill="rgba(255,255,255,0.08)" stroke="#6366f1" stroke-width="1.2"/>
+                <text x="95" y="48" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14" font-weight="bold">1. Rocket</text>
+                <polygon points="95,62 82,92 108,92" fill="#f59e0b"/>
+                <rect x="82" y="92" width="26" height="58" fill="#e2e8f0"/>
+                <circle cx="95" cy="112" r="6" fill="#1e3163"/>
+                <polygon points="82,130 70,152 82,150" fill="#dc2626"/>
+                <polygon points="108,130 120,152 108,150" fill="#dc2626"/>
+                <polygon points="86,150 95,176 104,150" fill="#fb923c"/>
+                <text x="95" y="198" text-anchor="middle" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12">Propelled by exhaust</text>
+                <text x="95" y="214" text-anchor="middle" fill="#94a3b8" font-family="Times New Roman, serif" font-size="11.5">from burning fuel</text>
+
+                <!-- Card 2: Artificial Satellite -->
+                <rect x="188" y="24" width="156" height="212" rx="10" fill="rgba(255,255,255,0.08)" stroke="#38bdf8" stroke-width="1.2"/>
+                <text x="266" y="48" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14" font-weight="bold">2. Artificial Satellite</text>
+                <circle cx="266" cy="142" r="24" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+                <ellipse cx="266" cy="118" rx="56" ry="22" fill="none" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.5"/>
+                <rect x="256" y="88" width="20" height="14" fill="#fbbf24"/>
+                <rect x="234" y="91" width="20" height="8" fill="#60a5fa"/>
+                <rect x="278" y="91" width="20" height="8" fill="#60a5fa"/>
+                <text x="266" y="198" text-anchor="middle" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12">Human-made object</text>
+                <text x="266" y="214" text-anchor="middle" fill="#94a3b8" font-family="Times New Roman, serif" font-size="11.5">in orbit (e.g., Sputnik)</text>
+
+                <!-- Card 3: Space Probes -->
+                <rect x="360" y="24" width="246" height="212" rx="10" fill="rgba(255,255,255,0.08)" stroke="#10b981" stroke-width="1.2"/>
+                <text x="483" y="48" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14" font-weight="bold">3. Uncrewed Space Probes</text>
+                <circle cx="483" cy="126" r="28" fill="#d97706" stroke="#fde68a" stroke-width="1.5"/>
+                <!-- Flyby path -->
+                <path d="M 378 84 Q 483 62 588 86" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 3"/>
+                <circle cx="412" cy="75" r="4.5" fill="#34d399"/>
+                <text x="412" y="67" text-anchor="middle" fill="#6ee7b7" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">Flyby</text>
+                <!-- Orbiter path -->
+                <ellipse cx="483" cy="126" rx="58" ry="38" fill="none" stroke="#60a5fa" stroke-width="1.6"/>
+                <circle cx="541" cy="126" r="4.5" fill="#60a5fa"/>
+                <text x="572" y="130" text-anchor="middle" fill="#93c5fd" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">Orbiter</text>
+                <!-- Lander -->
+                <rect x="477" y="92" width="12" height="8" fill="#f8fafc"/>
+                <line x1="477" y1="100" x2="473" y2="105" stroke="#f8fafc" stroke-width="1.5"/>
+                <line x1="489" y1="100" x2="493" y2="105" stroke="#f8fafc" stroke-width="1.5"/>
+                <text x="483" y="184" text-anchor="middle" fill="#fde68a" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">Lander (on surface)</text>
+                <text x="483" y="204" text-anchor="middle" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12">Cheaper, safer &amp; reaches</text>
+                <text x="483" y="220" text-anchor="middle" fill="#94a3b8" font-family="Times New Roman, serif" font-size="11.5">distant worlds without crew</text>
+
+                <!-- Card 4: Life Support & EMU -->
+                <rect x="622" y="24" width="240" height="212" rx="10" fill="rgba(255,255,255,0.08)" stroke="#f59e0b" stroke-width="1.2"/>
+                <text x="742" y="48" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14" font-weight="bold">4. Life Support &amp; EMU Suit</text>
+                <rect x="638" y="64" width="208" height="36" rx="6" fill="rgba(16,185,129,0.22)" stroke="#34d399"/>
+                <text x="742" y="80" text-anchor="middle" fill="#ecfdf5" font-family="Times New Roman, serif" font-size="12" font-weight="bold">Short Trips: O₂ + N₂ Tanks</text>
+                <text x="742" y="94" text-anchor="middle" fill="#a7f3d0" font-family="Times New Roman, serif" font-size="11">Mixed to match Earth's air</text>
+
+                <rect x="638" y="110" width="208" height="38" rx="6" fill="rgba(56,189,248,0.22)" stroke="#38bdf8"/>
+                <text x="742" y="126" text-anchor="middle" fill="#f0f9ff" font-family="Times New Roman, serif" font-size="12" font-weight="bold">Long Trips: Water Electrolysis</text>
+                <text x="742" y="142" text-anchor="middle" fill="#bae6fd" font-family="Times New Roman, serif" font-size="11.5">Electric current + H₂O → O₂ + H₂</text>
+
+                <rect x="638" y="158" width="208" height="62" rx="6" fill="rgba(245,158,11,0.20)" stroke="#fbbf24"/>
+                <text x="742" y="176" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="12" font-weight="bold">EMU Suit + Spacecraft Shield</text>
+                <text x="742" y="193" text-anchor="middle" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="11.5">• Supply O₂ &amp; remove CO₂</text>
+                <text x="742" y="209" text-anchor="middle" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="11.5">• Pressure + Solar Radiation Shield</text>
+              </svg>
+            </div>
+          </div>
+        `;
+      }
+
+      if (type === "L19") {
+        return `
+          <div class="diagram-card">
+            <div class="diagram-title">Figure 2. Official Venn Diagram (Page 101) &amp; Stellar Distance / Spectroscopy Reference (Mo4-L19)</div>
+            <div class="diagram-caption">Left: Exact placement of statements 1–6 in the Workbook Page 101 Venn Diagram. Right: Comparing AU vs. Light-Year and Spectroscope dispersion.</div>
+            <div class="svg-box">
+              <svg viewBox="0 0 880 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lesson 19 Venn Diagram and Spectroscopy Reference">
+                <!-- Left Panel: Venn Diagram -->
+                <rect x="8" y="8" width="530" height="254" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="273" y="32" text-anchor="middle" fill="#132043" font-family="Times New Roman, serif" font-size="15" font-weight="bold">Mo4-L19 Venn Diagram Key (Page 101)</text>
+                <circle cx="182" cy="148" r="102" fill="rgba(67, 56, 202, 0.12)" stroke="#312e81" stroke-width="2"/>
+                <circle cx="364" cy="148" r="102" fill="rgba(5, 150, 105, 0.12)" stroke="#047857" stroke-width="2"/>
+                <text x="144" y="68" text-anchor="middle" fill="#312e81" font-family="Times New Roman, serif" font-size="13.5" font-weight="bold">Apparent Magnitude</text>
+                <text x="273" y="88" text-anchor="middle" fill="#b45309" font-family="Times New Roman, serif" font-size="13.5" font-weight="bold">Both</text>
+                <text x="402" y="68" text-anchor="middle" fill="#047857" font-family="Times New Roman, serif" font-size="13.5" font-weight="bold">Absolute Magnitude</text>
+                <!-- Apparent statements: 3, 5, 6 -->
+                <text x="150" y="108" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#3: Sun is brightest</text>
+                <text x="150" y="122" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">object in the sky</text>
+                <text x="148" y="152" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#5: Does not describe</text>
+                <text x="148" y="166" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">actual brightness</text>
+                <text x="156" y="196" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#6: Scale with + and −</text>
+                <text x="156" y="210" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">numbers</text>
+                <!-- Both: 2 -->
+                <text x="273" y="142" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#2: Astronomers</text>
+                <text x="273" y="157" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">measure star</text>
+                <text x="273" y="172" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">brightness</text>
+                <!-- Absolute: 1, 4 -->
+                <text x="394" y="118" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#1: Luminosity = true</text>
+                <text x="394" y="132" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">brightness / energy output</text>
+                <text x="394" y="174" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#4: Depends on temp.</text>
+                <text x="394" y="188" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">&amp; size, not distance</text>
+
+                <!-- Right Panel: AU vs LY & Spectroscope -->
+                <rect x="554" y="8" width="318" height="254" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+                <text x="713" y="34" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14.5" font-weight="bold">Distance Units &amp; Spectroscope</text>
+                <!-- AU -->
+                <circle cx="590" cy="76" r="13" fill="#f59e0b"/>
+                <circle cx="670" cy="76" r="6" fill="#38bdf8"/>
+                <line x1="606" y1="76" x2="660" y2="76" stroke="#fde68a" stroke-width="2" stroke-dasharray="3 2"/>
+                <text x="765" y="72" text-anchor="middle" fill="#fde68a" font-family="Times New Roman, serif" font-size="12.5" font-weight="bold">1 AU (Solar System)</text>
+                <text x="765" y="87" text-anchor="middle" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="11">Sun ↔ Earth avg. distance</text>
+                <!-- Light-year -->
+                <circle cx="590" cy="126" r="8" fill="#f59e0b"/>
+                <circle cx="670" cy="126" r="5" fill="#f87171"/>
+                <line x1="602" y1="126" x2="662" y2="126" stroke="#34d399" stroke-width="2"/>
+                <text x="765" y="122" text-anchor="middle" fill="#6ee7b7" font-family="Times New Roman, serif" font-size="12.5" font-weight="bold">Light-Year (Interstellar)</text>
+                <text x="765" y="137" text-anchor="middle" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="11">Sun → Proxima Centauri</text>
+                <!-- Spectroscope -->
+                <line x1="572" y1="205" x2="646" y2="205" stroke="#ffffff" stroke-width="4"/>
+                <polygon points="650,175 696,232 630,232" fill="rgba(224,231,255,0.22)" stroke="#93c5fd" stroke-width="1.5"/>
+                <line x1="678" y1="196" x2="848" y2="176" stroke="#ef4444" stroke-width="3"/>
+                <line x1="680" y1="202" x2="848" y2="191" stroke="#f59e0b" stroke-width="3"/>
+                <line x1="682" y1="208" x2="848" y2="206" stroke="#eab308" stroke-width="3"/>
+                <line x1="684" y1="214" x2="848" y2="221" stroke="#22c55e" stroke-width="3"/>
+                <line x1="686" y1="220" x2="848" y2="236" stroke="#3b82f6" stroke-width="3"/>
+                <text x="762" y="254" text-anchor="middle" fill="#e0e7ff" font-family="Times New Roman, serif" font-size="11.5">Spectroscope spreads light → wavelengths (elements &amp; temp.)</text>
+              </svg>
+            </div>
+          </div>
+        `;
+      }
+
+      if (type === "L20") {
+        return `
+          <div class="diagram-card">
+            <div class="diagram-title">Figure 3. Official Venn Diagram (Page 103), Stellar Parallax Geometry &amp; Magnitude Scale (Mo4-L20)</div>
+            <div class="diagram-caption">Left: Exact placement of statements 1–6 in Workbook Page 103. Right: How Earth's orbit creates parallax angles and how lower magnitude numbers mean brighter stars.</div>
+            <div class="svg-box">
+              <svg viewBox="0 0 880 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lesson 20 Venn Diagram and Parallax Geometry">
+                <!-- Left Panel: Venn Diagram -->
+                <rect x="8" y="8" width="510" height="258" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="263" y="32" text-anchor="middle" fill="#132043" font-family="Times New Roman, serif" font-size="15" font-weight="bold">Mo4-L20 Venn Diagram Key (Page 103)</text>
+                <circle cx="176" cy="150" r="100" fill="rgba(67, 56, 202, 0.12)" stroke="#312e81" stroke-width="2"/>
+                <circle cx="350" cy="150" r="100" fill="rgba(5, 150, 105, 0.12)" stroke="#047857" stroke-width="2"/>
+                <text x="138" y="72" text-anchor="middle" fill="#312e81" font-family="Times New Roman, serif" font-size="13.5" font-weight="bold">Apparent Magnitude</text>
+                <text x="263" y="90" text-anchor="middle" fill="#b45309" font-family="Times New Roman, serif" font-size="13.5" font-weight="bold">Both</text>
+                <text x="388" y="72" text-anchor="middle" fill="#047857" font-family="Times New Roman, serif" font-size="13.5" font-weight="bold">Absolute Magnitude</text>
+                <!-- Apparent: 3, 4, 6 -->
+                <text x="142" y="108" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#3: Depends on star's</text>
+                <text x="142" y="122" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">distance from Earth</text>
+                <text x="142" y="152" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#4: Described by</text>
+                <text x="142" y="166" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">Greek Hipparchus</text>
+                <text x="148" y="198" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#6: Brightness seen</text>
+                <text x="148" y="212" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">by observer on Earth</text>
+                <!-- Both: 1 -->
+                <text x="263" y="138" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#1: Higher</text>
+                <text x="263" y="153" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">numbers =</text>
+                <text x="263" y="168" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">less bright</text>
+                <!-- Absolute: 2, 5 -->
+                <text x="382" y="124" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#2: Calculated from</text>
+                <text x="382" y="138" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">distance &amp; apparent mag.</text>
+                <text x="382" y="178" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11.5" font-weight="bold">#5: Lower absolute mag.</text>
+                <text x="382" y="192" text-anchor="middle" fill="#b91c1c" font-family="Times New Roman, serif" font-size="11">= higher luminosity</text>
+
+                <!-- Right Panel: Parallax & Magnitude Scale -->
+                <rect x="534" y="8" width="338" height="258" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+                <text x="703" y="32" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14.5" font-weight="bold">Stellar Parallax &amp; Magnitude Scale</text>
+                <!-- Earth orbit -->
+                <ellipse cx="622" cy="110" rx="18" ry="44" fill="none" stroke="#38bdf8" stroke-dasharray="3 3" stroke-width="1.3"/>
+                <circle cx="622" cy="110" r="10" fill="#f59e0b"/>
+                <circle cx="622" cy="66" r="6" fill="#38bdf8"/>
+                <circle cx="622" cy="154" r="6" fill="#38bdf8"/>
+                <text x="582" y="68" fill="#bae6fd" font-family="Times New Roman, serif" font-size="11">Jan (Earth)</text>
+                <text x="582" y="160" fill="#bae6fd" font-family="Times New Roman, serif" font-size="11">Jul (Earth)</text>
+                <!-- Nearby star -->
+                <polygon points="738,101 741,108 748,108 742,113 744,120 738,116 732,120 734,113 728,108 735,108" fill="#fef08a"/>
+                <text x="738" y="94" text-anchor="middle" fill="#fef08a" font-family="Times New Roman, serif" font-size="11">Nearby Star</text>
+                <!-- Sight lines -->
+                <line x1="628" y1="68" x2="846" y2="146" stroke="#a5b4fc" stroke-width="1.3"/>
+                <line x1="628" y1="152" x2="846" y2="74" stroke="#a5b4fc" stroke-width="1.3"/>
+                <circle cx="846" cy="74" r="3" fill="#e2e8f0"/>
+                <circle cx="846" cy="146" r="3" fill="#e2e8f0"/>
+                <text x="822" y="64" text-anchor="middle" fill="#94a3b8" font-family="Times New Roman, serif" font-size="10.5">Apparent shift</text>
+                <text x="822" y="162" text-anchor="middle" fill="#94a3b8" font-family="Times New Roman, serif" font-size="10.5">against background</text>
+
+                <!-- Magnitude Scale Bar -->
+                <line x1="560" y1="212" x2="848" y2="212" stroke="#f59e0b" stroke-width="3"/>
+                <polygon points="554,212 564,206 564,218" fill="#f59e0b"/>
+                <polygon points="854,212 844,206 844,218" fill="#94a3b8"/>
+                <text x="562" y="198" fill="#fde68a" font-family="Times New Roman, serif" font-size="12" font-weight="bold">−26.7 (Brighter)</text>
+                <text x="704" y="198" text-anchor="middle" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12">0</text>
+                <text x="846" y="198" text-anchor="end" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="12" font-weight="bold">+6 (Dimmer)</text>
+                <text x="704" y="236" text-anchor="middle" fill="#6ee7b7" font-family="Times New Roman, serif" font-size="12">Lower Number = Brighter Star • Higher Number = Dimmer Star</text>
+                <text x="704" y="253" text-anchor="middle" fill="#94a3b8" font-family="Times New Roman, serif" font-size="11">Sun (−26.7) &lt; Sirius (−1.5) &lt; Polaris (+2.0) &lt; Faint naked-eye (+6)</text>
+              </svg>
+            </div>
+          </div>
+        `;
+      }
+
+      if (type === "L21") {
+        return `
+          <div class="diagram-card">
+            <div class="diagram-title">Figure 4. Interior Layers, Atmospheric Layers &amp; Short-Term Solar Features of the Sun (Mo4-L21)</div>
+            <div class="diagram-caption">Visual study guide for Workbook Pages 105–106: Interior (Core, Radiative Zone, Convection Zone) vs. Atmosphere (Photosphere, Chromosphere, Corona) &amp; Solar Activity.</div>
+            <div class="svg-box">
+              <svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Structure of the Sun Cross Section Diagram">
+                <rect x="0" y="0" width="880" height="300" rx="12" fill="#0b132b"/>
+                <!-- Corona glow -->
+                <circle cx="310" cy="152" r="126" fill="rgba(253, 224, 71, 0.14)" stroke="#fde047" stroke-dasharray="6 4" stroke-width="1.5"/>
+                <!-- Chromosphere -->
+                <circle cx="310" cy="152" r="104" fill="#ea580c" stroke="#fb923c" stroke-width="2"/>
+                <!-- Photosphere -->
+                <circle cx="310" cy="152" r="95" fill="#f59e0b"/>
+                <!-- Cutaway wedge: Convection Zone -->
+                <path d="M 310 152 L 310 57 A 95 95 0 0 1 405 152 Z" fill="#f97316"/>
+                <!-- Radiative Zone -->
+                <path d="M 310 152 L 310 85 A 67 67 0 0 1 377 152 Z" fill="#fbbf24"/>
+                <!-- Core -->
+                <path d="M 310 152 L 310 116 A 36 36 0 0 1 346 152 Z" fill="#fef9c3"/>
+                <circle cx="310" cy="152" r="24" fill="#ffffff" opacity="0.85"/>
+                <!-- Sunspots -->
+                <circle cx="256" cy="128" r="7" fill="#1e1b4b"/>
+                <circle cx="272" cy="142" r="5" fill="#1e1b4b"/>
+                <!-- Prominence Loop -->
+                <path d="M 218 175 C 165 155, 165 215, 226 205" fill="none" stroke="#fb7185" stroke-width="5" stroke-linecap="round"/>
+                <!-- Solar Wind streams -->
+                <line x1="175" y1="75" x2="90" y2="48" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 3"/>
+                <line x1="168" y1="108" x2="76" y2="96" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 3"/>
+                <text x="102" y="38" text-anchor="middle" fill="#7dd3fc" font-family="Times New Roman, serif" font-size="13" font-weight="bold">Solar Wind</text>
+                <text x="102" y="53" text-anchor="middle" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="11">(to edge of solar system)</text>
+
+                <!-- Left labels -->
+                <text x="108" y="132" text-anchor="middle" fill="#fde68a" font-family="Times New Roman, serif" font-size="13" font-weight="bold">Sunspots</text>
+                <line x1="145" y1="128" x2="246" y2="128" stroke="#fde68a" stroke-width="1.2"/>
+                <text x="108" y="218" text-anchor="middle" fill="#fda4af" font-family="Times New Roman, serif" font-size="13" font-weight="bold">Prominence / Flare</text>
+                <line x1="172" y1="212" x2="188" y2="195" stroke="#fda4af" stroke-width="1.2"/>
+
+                <!-- Right Panel: Structured Legend -->
+                <rect x="468" y="20" width="392" height="122" rx="10" fill="rgba(255,255,255,0.08)" stroke="#fbbf24" stroke-width="1.2"/>
+                <text x="484" y="43" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14.5" font-weight="bold">INTERIOR LAYERS (3 Layers — Q2 on p. 106)</text>
+                <text x="484" y="67" fill="#ffffff" font-family="Times New Roman, serif" font-size="13"><tspan font-weight="bold" fill="#fef08a">1. Core:</tspan> Nuclear fusion occurs here (atoms combine → energy).</text>
+                <text x="484" y="91" fill="#ffffff" font-family="Times New Roman, serif" font-size="13"><tspan font-weight="bold" fill="#fbbf24">2. Radiative Zone:</tspan> Shell of cooler hydrogen above the core.</text>
+                <text x="484" y="115" fill="#ffffff" font-family="Times New Roman, serif" font-size="13"><tspan font-weight="bold" fill="#fb923c">3. Convection Zone:</tspan> Hot gas rises, cool gas sinks toward surface.</text>
+
+                <rect x="468" y="156" width="392" height="124" rx="10" fill="rgba(255,255,255,0.08)" stroke="#38bdf8" stroke-width="1.2"/>
+                <text x="484" y="179" fill="#bae6fd" font-family="Times New Roman, serif" font-size="14.5" font-weight="bold">ATMOSPHERE LAYERS (3 Layers — Q2 on p. 105)</text>
+                <text x="484" y="203" fill="#ffffff" font-family="Times New Roman, serif" font-size="13"><tspan font-weight="bold" fill="#f59e0b">1. Photosphere:</tspan> Apparent surface; <tspan font-weight="bold" fill="#6ee7b7">most visible from Earth</tspan>.</text>
+                <text x="484" y="227" fill="#ffffff" font-family="Times New Roman, serif" font-size="13"><tspan font-weight="bold" fill="#fb7185">2. Chromosphere:</tspan> Orange-red layer above the photosphere.</text>
+                <text x="484" y="251" fill="#ffffff" font-family="Times New Roman, serif" font-size="13"><tspan font-weight="bold" fill="#fde047">3. Corona:</tspan> Wide outermost layer; source of CMEs &amp; solar wind.</text>
+              </svg>
+            </div>
+          </div>
+        `;
+      }
+
+      if (type === "L22") {
+        return `
+          <div class="diagram-card">
+            <div class="diagram-title">Figure 5. Hertzsprung–Russell (H–R) Diagram &amp; Star Color–Mass Relationship (Mo4-L22)</div>
+            <div class="diagram-caption">Visual study guide for Workbook Pages 107–108: Plotting Luminosity (vertical) vs. Surface Temperature (horizontal, hottest on left → coolest on right).</div>
+            <div class="svg-box">
+              <svg viewBox="0 0 880 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hertzsprung-Russell Diagram">
+                <rect x="0" y="0" width="880" height="320" rx="12" fill="#0b132b"/>
+                <!-- Plot Area -->
+                <rect x="86" y="34" width="510" height="226" fill="#111c3a" stroke="#475569" stroke-width="1.5"/>
+                <!-- Grid lines -->
+                <line x1="86" y1="90" x2="596" y2="90" stroke="#1e293b" stroke-width="1"/>
+                <line x1="86" y1="147" x2="596" y2="147" stroke="#1e293b" stroke-width="1"/>
+                <line x1="86" y1="203" x2="596" y2="203" stroke="#1e293b" stroke-width="1"/>
+                <!-- Y-axis label -->
+                <text x="26" y="148" text-anchor="middle" transform="rotate(-90 26 148)" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14" font-weight="bold">Luminosity (True Brightness) ↑</text>
+                <text x="78" y="48" text-anchor="end" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="11.5">High</text>
+                <text x="78" y="151" text-anchor="end" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="11.5">1 (Sun)</text>
+                <text x="78" y="254" text-anchor="end" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="11.5">Low</text>
+
+                <!-- X-axis labels (Temperature reversed) -->
+                <text x="341" y="302" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14" font-weight="bold">← Hotter (Blue-White, High Mass)     Surface Temperature     Cooler (Red, Low Mass) →</text>
+                <text x="128" y="278" text-anchor="middle" fill="#60a5fa" font-family="Times New Roman, serif" font-size="12" font-weight="bold">Blue-White</text>
+                <text x="234" y="278" text-anchor="middle" fill="#f8fafc" font-family="Times New Roman, serif" font-size="12" font-weight="bold">White</text>
+                <text x="341" y="278" text-anchor="middle" fill="#fde047" font-family="Times New Roman, serif" font-size="12" font-weight="bold">Yellow</text>
+                <text x="448" y="278" text-anchor="middle" fill="#fb923c" font-family="Times New Roman, serif" font-size="12" font-weight="bold">Orange</text>
+                <text x="548" y="278" text-anchor="middle" fill="#f87171" font-family="Times New Roman, serif" font-size="12" font-weight="bold">Red</text>
+
+                <!-- Main Sequence Band -->
+                <path d="M 118 52 C 225 104, 385 162, 560 238" fill="none" stroke="rgba(147,197,253,0.22)" stroke-width="28" stroke-linecap="round"/>
+                <!-- Main Sequence Stars -->
+                <circle cx="122" cy="54" r="11" fill="#60a5fa" stroke="#ffffff" stroke-width="1.5"/>
+                <circle cx="185" cy="84" r="9" fill="#bfdbfe"/>
+                <circle cx="255" cy="116" r="8" fill="#ffffff"/>
+                <circle cx="341" cy="147" r="8.5" fill="#fde047" stroke="#f59e0b" stroke-width="2"/>
+                <text x="341" y="133" text-anchor="middle" fill="#fef08a" font-family="Times New Roman, serif" font-size="12" font-weight="bold">Sun</text>
+                <circle cx="438" cy="184" r="6.5" fill="#fb923c"/>
+                <circle cx="548" cy="232" r="5.5" fill="#ef4444"/>
+                <text x="242" y="156" transform="rotate(23 242 156)" fill="#e0e7ff" font-family="Times New Roman, serif" font-size="13.5" font-weight="bold">MAIN SEQUENCE (Most Stars)</text>
+
+                <!-- Supergiants -->
+                <ellipse cx="456" cy="62" rx="92" ry="18" fill="rgba(239,68,68,0.20)" stroke="#f87171" stroke-dasharray="4 3"/>
+                <circle cx="410" cy="62" r="9" fill="#fde047"/>
+                <circle cx="508" cy="62" r="13" fill="#ef4444"/>
+                <text x="456" y="48" text-anchor="middle" fill="#fca5a5" font-family="Times New Roman, serif" font-size="12.5" font-weight="bold">Supergiants</text>
+
+                <!-- Giants -->
+                <ellipse cx="486" cy="116" rx="70" ry="18" fill="rgba(251,146,60,0.20)" stroke="#fb923c" stroke-dasharray="4 3"/>
+                <circle cx="468" cy="116" r="9" fill="#fb923c"/>
+                <circle cx="512" cy="116" r="10" fill="#f87171"/>
+                <text x="486" y="104" text-anchor="middle" fill="#fed7aa" font-family="Times New Roman, serif" font-size="12.5" font-weight="bold">Giants</text>
+
+                <!-- White Dwarfs -->
+                <ellipse cx="218" cy="226" rx="68" ry="16" fill="rgba(226,232,240,0.16)" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+                <circle cx="195" cy="226" r="4.5" fill="#e0f2fe"/>
+                <circle cx="240" cy="226" r="4.5" fill="#ffffff"/>
+                <text x="218" y="216" text-anchor="middle" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12.5" font-weight="bold">White Dwarfs</text>
+
+                <!-- Right Panel Summary -->
+                <rect x="614" y="34" width="248" height="226" rx="10" fill="rgba(255,255,255,0.07)" stroke="#6366f1" stroke-width="1.2"/>
+                <text x="738" y="60" text-anchor="middle" fill="#fef3c7" font-family="Times New Roman, serif" font-size="14.5" font-weight="bold">Key Exam Takeaways</text>
+                <text x="628" y="88" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12.5">• <tspan font-weight="bold" fill="#60a5fa">Blue-White</tspan> = Hottest &amp; Most Mass</text>
+                <text x="628" y="112" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12.5">• <tspan font-weight="bold" fill="#f87171">Red</tspan> = Coolest &amp; Least Mass</text>
+                <text x="628" y="138" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12.5">• <tspan font-weight="bold" fill="#fde047">Order of Mass (High → Low):</tspan></text>
+                <text x="636" y="156" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="12">Blue-white → White → Yellow →</text>
+                <text x="636" y="172" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="12">Orange → Red</text>
+                <text x="628" y="200" fill="#e2e8f0" font-family="Times New Roman, serif" font-size="12.5">• <tspan font-weight="bold" fill="#6ee7b7">Main Sequence Rule:</tspan></text>
+                <text x="636" y="218" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="12">Mass determines BOTH a star's</text>
+                <text x="636" y="234" fill="#cbd5e1" font-family="Times New Roman, serif" font-size="12">temperature and luminosity.</text>
+              </svg>
+            </div>
+          </div>
+        `;
+      }
+      return "";
+    }
+
+    // =========================================================================
+    // RENDERING HELPERS
+    // =========================================================================
+    function renderGradeButtons(itemId) {
+      const g = state.grades[itemId] || null;
+      return `
+        <div class="grade-controls">
+          <button type="button" class="grade-btn ${g === 'correct' ? 'active-correct' : ''}" data-action="grade" data-id="${itemId}" data-val="correct">✓ Correct</button>
+          <button type="button" class="grade-btn ${g === 'review' ? 'active-review' : ''}" data-action="grade" data-id="${itemId}" data-val="review">✗ Review</button>
+        </div>
+      `;
+    }
+
+    function renderAnswerBlock(itemId, innerHtml) {
+      const isHidden = state.selfTestMode && !state.revealed[itemId];
+      if (isHidden) {
+        return `
+          <div class="answer-box answer-masked">
+            <span style="color:var(--slate-600); font-style:italic;">Answer hidden in Self-Test Mode — check your workbook first.</span>
+            <button type="button" class="btn btn-outline btn-sm" data-action="reveal" data-id="${itemId}">Reveal Answer</button>
+          </div>
+        `;
+      }
+      return `<div class="answer-box">${innerHtml}</div>`;
+    }
+
+    function passesFilter(itemId) {
+      const g = state.grades[itemId] || null;
+      if (state.filter === "all") return true;
+      if (state.filter === "unchecked") return g === null;
+      if (state.filter === "correct") return g === "correct";
+      if (state.filter === "review") return g === "review";
+      return true;
+    }
+
+    function renderSection(sec) {
+      const visibleItems = sec.items.filter(i => passesFilter(i.id));
+      if (visibleItems.length === 0) {
+        return `
+          <section class="section-card">
+            <div class="section-header">
+              <div class="section-title">${sec.title}</div>
+              <span class="page-chip">${sec.page}</span>
+            </div>
+            <div class="section-body" style="color:var(--slate-500); font-style:italic;">
+              No items in this section match the current filter ("${state.filter}").
+            </div>
+          </section>
+        `;
+      }
+
+      let bodyHtml = "";
+
+      if (sec.wordBank) {
+        bodyHtml += `<div class="word-bank"><strong style="color:var(--navy-900); margin-right:4px;">Word Bank:</strong> ${sec.wordBank.map(w => `<span class="bank-chip">${w}</span>`).join("")}</div>`;
+      }
+
+      if (sec.type === "matrix") {
+        bodyHtml += `
+          <div class="table-wrap">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th style="width:40%;">Changing Features of the Sun</th>
+                  ${sec.columns.map(c => `<th style="text-align:center;">${c}</th>`).join("")}
+                  <th style="text-align:center; width:155px;">Self-Grade</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${visibleItems.map(item => {
+                  const g = state.grades[item.id] || "";
+                  const rowBg = g === "correct" ? "background:#ecfdf5;" : g === "review" ? "background:#fef2f2;" : "";
+                  const isHidden = state.selfTestMode && !state.revealed[item.id];
+                  return `
+                    <tr style="${rowBg}">
+                      <td>
+                        <strong>${item.num}</strong> ${item.prompt}
+                        <div class="thai-note">${item.thai}</div>
+                      </td>
+                      ${sec.columns.map((col, idx) => {
+                        if (isHidden) {
+                          return idx === 0
+                            ? `<td colspan="${sec.columns.length}" style="text-align:center;"><button type="button" class="btn btn-outline btn-sm" data-action="reveal" data-id="${item.id}">Reveal Checkmark</button></td>`
+                            : "";
+                        }
+                        return `<td class="check-cell">${item.checked.includes(idx) ? "✓" : ""}</td>`;
+                      }).join("")}
+                      <td style="text-align:center;">${renderGradeButtons(item.id)}</td>
+                    </tr>
+                  `;
+                }).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else {
+        bodyHtml += visibleItems.map(item => {
+          const g = state.grades[item.id] || "";
+          const statusClass = g === "correct" ? "status-correct" : g === "review" ? "status-review" : "";
+
+          if (sec.type === "letterbox") {
+            const isHidden = state.selfTestMode && !state.revealed[item.id];
+            const boxesHtml = item.boxes.map(b => `
+              <div class="letter-word">
+                ${b.word.split("").map((ch, idx) => `<span class="letter-cell ${b.shaded.includes(idx) ? 'shaded' : ''}">${isHidden ? '&nbsp;' : ch}</span>`).join("")}
+              </div>
+            `).join("");
+            return `
+              <div class="item-row ${statusClass}">
+                <div class="item-top">
+                  <div class="item-q"><span class="q-num">${item.num}</span> ${item.prompt}</div>
+                  ${renderGradeButtons(item.id)}
+                </div>
+                <div class="letter-grid-wrap">${boxesHtml}</div>
+                ${renderAnswerBlock(item.id, `<span class="answer-label">Official Answer:</span> <span class="answer-val">${item.answer}</span>`)}
+                <div class="thai-note">${item.thai}</div>
+              </div>
+            `;
+          }
+
+          if (sec.type === "tf") {
+            const tfBadge = item.tf === "T"
+              ? `<span style="background:var(--emerald-600); color:#fff; padding:2px 8px; border-radius:4px; font-weight:700;">T (True)</span>`
+              : `<span style="background:var(--crimson-600); color:#fff; padding:2px 8px; border-radius:4px; font-weight:700;">F (False)</span> &nbsp;→&nbsp; Replace underlined word(s) with: <span class="answer-val">${item.correction}</span>`;
+            return `
+              <div class="item-row ${statusClass}">
+                <div class="item-top">
+                  <div class="item-q"><span class="q-num">${item.num}</span> ${item.promptHtml}</div>
+                  ${renderGradeButtons(item.id)}
+                </div>
+                ${renderAnswerBlock(item.id, `<span class="answer-label">Official Answer:</span> ${tfBadge}`)}
+                <div class="thai-note">${item.thai}</div>
+              </div>
+            `;
+          }
+
+          if (sec.type === "qa") {
+            return `
+              <div class="item-row ${statusClass}">
+                <div class="item-top">
+                  <div class="item-q"><span class="q-num">${item.num}</span> <strong>${item.question}</strong></div>
+                  ${renderGradeButtons(item.id)}
+                </div>
+                ${renderAnswerBlock(item.id, `<span class="answer-label">Model Answer:</span> <span class="answer-val" style="color:var(--navy-900); font-weight:400;">${item.answer}</span>`)}
+                <div class="thai-note">${item.thai}</div>
+              </div>
+            `;
+          }
+
+          if (sec.type === "mcq") {
+            const isHidden = state.selfTestMode && !state.revealed[item.id];
+            return `
+              <div class="item-row ${statusClass}">
+                <div class="item-top">
+                  <div class="item-q">
+                    <span class="q-num">${item.num}</span> ${item.prompt}
+                    <div class="mcq-options">
+                      ${item.options.map(opt => {
+                        const isRight = !isHidden && opt.startsWith(item.answer + ".");
+                        return `<div class="mcq-opt ${isRight ? 'is-correct-opt' : ''}">${opt} ${isRight ? '✓' : ''}</div>`;
+                      }).join("")}
+                    </div>
+                  </div>
+                  ${renderGradeButtons(item.id)}
+                </div>
+                ${renderAnswerBlock(item.id, `<span class="answer-label">Official Answer:</span> <span class="answer-val">${item.answerText}</span>`)}
+                <div class="thai-note">${item.thai}</div>
+              </div>
+            `;
+          }
+
+          if (sec.type === "venn") {
+            const zoneColor = item.zone === "left" ? "var(--indigo-700)" : item.zone === "both" ? "var(--gold-600)" : "var(--emerald-700)";
+            return `
+              <div class="item-row ${statusClass}">
+                <div class="item-top">
+                  <div class="item-q"><span class="q-num">${item.num}</span> ${item.prompt}</div>
+                  ${renderGradeButtons(item.id)}
+                </div>
+                ${renderAnswerBlock(item.id, `<span class="answer-label">Venn Diagram Section:</span> <span class="answer-val" style="color:${zoneColor};">${item.answer}</span>`)}
+                <div class="thai-note">${item.thai}</div>
+              </div>
+            `;
+          }
+
+          // completion, circle, matching
+          const displayAns = item.answerText ? item.answerText : item.answer;
+          return `
+            <div class="item-row ${statusClass}">
+              <div class="item-top">
+                <div class="item-q"><span class="q-num">${item.num}</span> ${item.prompt}</div>
+                ${renderGradeButtons(item.id)}
+              </div>
+              ${renderAnswerBlock(item.id, `<span class="answer-label">Official Answer:</span> <span class="answer-val">${displayAns}</span>`)}
+              <div class="thai-note">${item.thai}</div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      return `
+        <section class="section-card">
+          <div class="section-header">
+            <div class="section-title">${sec.title}</div>
+            <span class="page-chip">${sec.page}</span>
+          </div>
+          <div class="section-direction"><strong>Direction:</strong> ${sec.direction}</div>
+          <div class="section-body">${bodyHtml}</div>
+        </section>
+      `;
+    }
+
+    function renderOverview() {
+      const cards = LESSONS.map(lesson => {
+        const items = getLessonItems(lesson);
+        const correct = items.filter(i => state.grades[i.id] === "correct").length;
+        const review = items.filter(i => state.grades[i.id] === "review").length;
+        const checked = correct + review;
+        const pct = Math.round((checked / items.length) * 100);
+        return `
+          <article class="overview-lesson-card">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+                <span class="lesson-code">${lesson.code}</span>
+                <span style="font-size:13px; font-weight:700; color:var(--slate-600);">${lesson.pages}</span>
+              </div>
+              <h3>${lesson.title}</h3>
+              <div class="thai-note" style="margin:4px 0 8px;">${lesson.thaiTitle}</div>
+              <p>${lesson.summary}</p>
+            </div>
+            <div>
+              <div style="display:flex; justify-content:space-between; font-size:13.5px; font-weight:700; color:var(--navy-900);">
+                <span>Checked: ${checked} / ${items.length}</span>
+                <span style="color:var(--emerald-700);">✓ ${correct}</span>
+                <span style="color:var(--crimson-700);">✗ ${review}</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width:${pct}%;"></div></div>
+              <button type="button" class="btn btn-outline" style="width:100%; justify-content:center; margin-top:10px;" data-action="goto-tab" data-tab="${lesson.id}">
+                Open ${lesson.code} Answer Key →
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      return `
+        <div class="lesson-banner">
+          <div>
+            <span class="lesson-code">Self-Grading Guide • Grade 9 (SMBP 3.4)</span>
+            <h2 class="lesson-title">Module 4: Space Travel &amp; Stellar Astronomy (Lessons 18–22)</h2>
+            <p class="lesson-meta">104 official workbook items verified across Pages 99–108. Compare your written workbook answers, mark <strong>✓ Correct</strong> or <strong>✗ Review</strong>, and download your Times New Roman Word self-grading report.</p>
+          </div>
+        </div>
+        <div class="overview-grid">${cards}</div>
+        <section class="section-card">
+          <div class="section-header">
+            <div class="section-title">How to Use This Self-Grading App (วิธีตรวจคำตอบด้วยตนเอง)</div>
+            <span class="page-chip">3 Easy Steps</span>
+          </div>
+          <div class="section-body">
+            <div class="table-wrap">
+              <table class="academic-table">
+                <thead>
+                  <tr>
+                    <th style="width:15%;">Step</th>
+                    <th style="width:45%;">English Instruction</th>
+                    <th style="width:40%;">คำแนะนำภาษาไทย</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Step 1</strong></td>
+                    <td>Enter your name and class number at the top, then open any lesson tab (<strong>L18–L22</strong>).</td>
+                    <td>พิมพ์ชื่อและเลขที่ด้านบน จากนั้นเลือกบทเรียนที่ต้องการตรวจ (<strong>L18–L22</strong>)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Step 2</strong></td>
+                    <td>Cross-check each workbook answer and click <strong>✓ Correct</strong> if it matches, or <strong>✗ Review</strong> to flag it for correction in your workbook.</td>
+                    <td>ตรวจเทียบคำตอบในแบบฝึกหัด กด <strong>✓ Correct</strong> เมื่อถูกต้อง หรือกด <strong>✗ Review</strong> เพื่อทำเครื่องหมายแก้ไขในสมุด</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Step 3</strong></td>
+                    <td>Use <strong>Self-Test Mode</strong> before exams to practice from memory, and click <strong>Download Word Grading Report (.doc)</strong> to save your score summary.</td>
+                    <td>เปิด <strong>Self-Test Mode</strong> เพื่อฝึกทบทวนก่อนสอบ และกดดาวน์โหลดรายงานผลการตรวจเป็นไฟล์ Word ได้ทันที</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderGlossary() {
+      const q = state.glossaryQuery.trim().toLowerCase();
+      const filtered = GLOSSARY.filter(g =>
+        !q || g.en.toLowerCase().includes(q) || g.th.toLowerCase().includes(q) || g.def.toLowerCase().includes(q) || g.lesson.toLowerCase().includes(q)
+      );
+      return `
+        <div class="lesson-banner">
+          <div>
+            <span class="lesson-code">Bilingual Reference • EN – TH</span>
+            <h2 class="lesson-title">Module 4 (Lessons 18–22) Bilingual Science Glossary</h2>
+            <p class="lesson-meta">26 essential English–Thai astronomy and space exploration terms for SMBP 3.4 students.</p>
+          </div>
+        </div>
+        <section class="section-card">
+          <div class="section-body">
+            <div class="glossary-controls">
+              <label for="glossarySearch" style="font-weight:700;">Search Term:</label>
+              <input id="glossarySearch" class="field-input" style="min-width:260px;" type="text" value="${state.glossaryQuery.replace(/"/g, '&quot;')}" placeholder="Type English, Thai, or lesson (e.g., L21, parallax)..." />
+              <span style="font-size:14px; color:var(--slate-600);">Showing ${filtered.length} of ${GLOSSARY.length} terms</span>
+            </div>
+            <div class="table-wrap">
+              <table class="academic-table">
+                <thead>
+                  <tr>
+                    <th style="width:22%;">English Term</th>
+                    <th style="width:22%;">Thai Term (ภาษาไทย)</th>
+                    <th style="width:10%;">Lesson</th>
+                    <th style="width:46%;">Scientific Definition</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${filtered.map(g => `
+                    <tr>
+                      <td><strong>${g.en}</strong></td>
+                      <td style="color:#78350f; font-weight:700;">${g.th}</td>
+                      <td><span class="lesson-code" style="margin:0;">${g.lesson}</span></td>
+                      <td>${g.def}</td>
+                    </tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderLessonView(lesson) {
+      const items = getLessonItems(lesson);
+      const correct = items.filter(i => state.grades[i.id] === "correct").length;
+      const review = items.filter(i => state.grades[i.id] === "review").length;
+      const checked = correct + review;
+
+      return `
+        <div class="lesson-banner">
+          <div>
+            <span class="lesson-code">${lesson.code} • ${lesson.pages}</span>
+            <h2 class="lesson-title">${lesson.title}</h2>
+            <div class="thai-note" style="margin-top:6px; display:inline-block;">${lesson.thaiTitle}</div>
+            <p class="lesson-meta">Lesson Progress: <strong>${checked}/${items.length}</strong> checked • <span style="color:var(--emerald-700); font-weight:700;">✓ ${correct} Correct</span> • <span style="color:var(--crimson-700); font-weight:700;">✗ ${review} Review</span></p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn btn-emerald btn-sm" data-action="mark-lesson-correct" data-lesson="${lesson.id}">Mark Lesson All ✓</button>
+            <button type="button" class="btn btn-outline btn-sm" data-action="reset-lesson" data-lesson="${lesson.id}">Clear Lesson</button>
+          </div>
+        </div>
+
+        ${renderDiagramSVG(lesson.diagramType)}
+
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button type="button" class="filter-pill ${state.filter === 'all' ? 'active' : ''}" data-action="set-filter" data-filter="all">All (${items.length})</button>
+            <button type="button" class="filter-pill ${state.filter === 'unchecked' ? 'active' : ''}" data-action="set-filter" data-filter="unchecked">Unchecked (${items.length - checked})</button>
+            <button type="button" class="filter-pill ${state.filter === 'correct' ? 'active' : ''}" data-action="set-filter" data-filter="correct">Correct ✓ (${correct})</button>
+            <button type="button" class="filter-pill ${state.filter === 'review' ? 'active' : ''}" data-action="set-filter" data-filter="review">Needs Review ✗ (${review})</button>
+          </div>
+          ${state.selfTestMode ? `<button type="button" class="btn btn-outline btn-sm" data-action="reveal-lesson" data-lesson="${lesson.id}">Reveal All in ${lesson.code}</button>` : ''}
+        </div>
+
+        ${lesson.sections.map(sec => renderSection(sec)).join("")}
+      `;
+    }
+
+    function updateDashboard() {
+      const all = getAllItems();
+      const total = all.length;
+      const correct = all.filter(i => state.grades[i.id] === "correct").length;
+      const review = all.filter(i => state.grades[i.id] === "review").length;
+      const checked = correct + review;
+      const acc = checked > 0 ? Math.round((correct / checked) * 100) : 0;
+      const pctChecked = total > 0 ? Math.round((checked / total) * 100) : 0;
+
+      document.getElementById("statScore").textContent = `${correct} / ${total}`;
+      document.getElementById("statChecked").textContent = `${checked} / ${total}`;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("statReview").textContent = `${review}`;
+      document.getElementById("overallProgressBar").style.width = `${pctChecked}%`;
+    }
+
+    function renderTabs() {
+      const tabsEl = document.getElementById("navTabs");
+      const all = getAllItems();
+      const totalChecked = all.filter(i => state.grades[i.id]).length;
+
+      let html = `
+        <button type="button" class="tab-btn ${state.activeTab === 'OVERVIEW' ? 'active' : ''}" data-action="goto-tab" data-tab="OVERVIEW">
+          Overview <span class="tab-badge">${totalChecked}/${all.length}</span>
+        </button>
+      `;
+
+      LESSONS.forEach(lesson => {
+        const items = getLessonItems(lesson);
+        const done = items.filter(i => state.grades[i.id]).length;
+        html += `
+          <button type="button" class="tab-btn ${state.activeTab === lesson.id ? 'active' : ''}" data-action="goto-tab" data-tab="${lesson.id}">
+            ${lesson.code} <span class="tab-badge">${done}/${items.length}</span>
+          </button>
+        `;
+      });
+
+      html += `
+        <button type="button" class="tab-btn ${state.activeTab === 'GLOSSARY' ? 'active' : ''}" data-action="goto-tab" data-tab="GLOSSARY">
+          Bilingual Glossary <span class="tab-badge">${GLOSSARY.length}</span>
+        </button>
+      `;
+
+      tabsEl.innerHTML = html;
+    }
+
+    function renderApp() {
+      document.body.classList.toggle("thai-hidden", !state.showThai);
+
+      const stBtn = document.getElementById("toggleSelfTest");
+      stBtn.textContent = `Self-Test Mode: ${state.selfTestMode ? "ON" : "OFF"}`;
+      stBtn.classList.toggle("active", state.selfTestMode);
+
+      const thBtn = document.getElementById("toggleThai");
+      thBtn.textContent = `Thai Bilingual Hints (ภาษาไทย): ${state.showThai ? "ON" : "OFF"}`;
+      thBtn.classList.toggle("active-gold", state.showThai);
+
+      updateDashboard();
+      renderTabs();
+
+      const contentEl = document.getElementById("appContent");
+      if (state.activeTab === "OVERVIEW") {
+        contentEl.innerHTML = renderOverview();
+      } else if (state.activeTab === "GLOSSARY") {
+        contentEl.innerHTML = renderGlossary();
+        const searchInput = document.getElementById("glossarySearch");
+        if (searchInput) {
+          searchInput.addEventListener("input", (e) => {
+            state.glossaryQuery = e.target.value;
+            const pos = e.target.selectionStart;
+            renderApp();
+            const restored = document.getElementById("glossarySearch");
+            if (restored) { restored.focus(); restored.setSelectionRange(pos, pos); }
+          });
+        }
+      } else {
+        const lesson = LESSONS.find(l => l.id === state.activeTab) || LESSONS[0];
+        contentEl.innerHTML = renderLessonView(lesson);
+      }
+    }
+
+    // =========================================================================
+    // WORD SELF-GRADING REPORT EXPORT (.doc in Times New Roman)
+    // =========================================================================
+    function exportWordReport() {
+      const all = getAllItems();
+      const total = all.length;
+      const correct = all.filter(i => state.grades[i.id] === "correct").length;
+      const reviewItems = all.filter(i => state.grades[i.id] === "review");
+      const checked = correct + reviewItems.length;
+      const acc = checked > 0 ? Math.round((correct / checked) * 100) : 0;
+      const student = state.studentName.trim() || "____________________________";
+      const rollNo = state.studentNo.trim() || "____";
+      const dateStr = new Date().toLocaleDateString("en-GB", { year: "numeric", month: "long", day: "numeric" });
+
+      const lessonRows = LESSONS.map(l => {
+        const items = getLessonItems(l);
+        const c = items.filter(i => state.grades[i.id] === "correct").length;
+        const r = items.filter(i => state.grades[i.id] === "review").length;
+        return `
+          <tr>
+            <td>${l.code}: ${l.title} (${l.pages})</td>
+            <td style="text-align:center;">${items.length}</td>
+            <td style="text-align:center; color:#047857; font-weight:bold;">${c}</td>
+            <td style="text-align:center; color:#b91c1c; font-weight:bold;">${r}</td>
+            <td style="text-align:center;">${items.length - (c + r)}</td>
+          </tr>
+        `;
+      }).join("");
+
+      const reviewRows = reviewItems.length > 0
+        ? reviewItems.map(item => `
+            <tr>
+              <td>${item.lessonCode} (${item.page})</td>
+              <td>${item.sectionTitle} — #${item.num}</td>
+              <td style="color:#b91c1c; font-weight:bold;">${item.answerText || item.correction || item.answer}</td>
+            </tr>
+          `).join("")
+        : `<tr><td colspan="3" style="text-align:center; font-style:italic;">No items flagged for review.</td></tr>`;
+
+      const docHtml = `
+        <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+        <head>
+          <meta charset="utf-8"/>
+          <title>SMBP 3.4 Workbook Self-Grading Report</title>
+          <style>
+            body { font-family: "Times New Roman", Times, serif; font-size: 11pt; color: #0f172a; line-height: 1.45; }
+            h1 { font-size: 15pt; color: #132043; text-align: center; margin-bottom: 4pt; }
+            h2 { font-size: 12pt; color: #312e81; margin-top: 14pt; margin-bottom: 6pt; border-bottom: 1pt solid #cbd5e1; padding-bottom: 2pt; }
+            .sub { text-align: center; font-size: 10.5pt; color: #475569; margin-bottom: 12pt; }
+            table { width: 100%; border-collapse: collapse; margin-top: 6pt; font-size: 10pt; }
+            th { background: #132043; color: #ffffff; padding: 6pt; border: 1pt solid #132043; text-align: left; }
+            td { padding: 5pt 6pt; border: 1pt solid #cbd5e1; }
+          </style>
+        </head>
+        <body>
+          <h1>CHALERMKWANSATREE SCHOOL, PHITSANULOK (SMBP 3.4)</h1>
+          <div class="sub">NeoScience Level 3 — Module 4 (Lessons 18–22, Pages 99–108) Workbook Self-Grading Report</div>
+          <table>
+            <tr>
+              <td><strong>Student Name:</strong> ${student}</td>
+              <td><strong>Class:</strong> M.3/4 (SMBP 3.4)</td>
+              <td><strong>No.:</strong> ${rollNo}</td>
+              <td><strong>Date:</strong> ${dateStr}</td>
+            </tr>
+            <tr>
+              <td><strong>Total Correct (✓):</strong> ${correct} / ${total}</td>
+              <td><strong>Checked:</strong> ${checked} / ${total}</td>
+              <td><strong>Needs Review (✗):</strong> ${reviewItems.length}</td>
+              <td><strong>Accuracy:</strong> ${acc}%</td>
+            </tr>
+          </table>
+
+          <h2>1. Lesson-by-Lesson Self-Grading Summary</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Lesson &amp; Workbook Pages</th>
+                <th style="text-align:center;">Total</th>
+                <th style="text-align:center;">Correct (✓)</th>
+                <th style="text-align:center;">Review (✗)</th>
+                <th style="text-align:center;">Unchecked</th>
+              </tr>
+            </thead>
+            <tbody>${lessonRows}</tbody>
+          </table>
+
+          <h2>2. Items Flagged for Workbook Correction (✗ Review)</h2>
+          <table>
+            <thead>
+              <tr>
+                <th style="width:20%;">Lesson / Page</th>
+                <th style="width:45%;">Section &amp; Item</th>
+                <th style="width:35%;">Official Answer Key</th>
+              </tr>
+            </thead>
+            <tbody>${reviewRows}</tbody>
+          </table>
+        </body>
+        </html>
+      `;
+
+      const blob = new Blob(["\ufeff" + docHtml], { type: "application/msword" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      const safeName = (state.studentName.trim() || "Student").replace(/[^a-zA-Z0-9_-]+/g, "_");
+      a.download = `SMBP_3.4_M4_L18-22_SelfGrading_${safeName}.doc`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Times New Roman Word self-grading report downloaded!");
+    }
+
+    // =========================================================================
+    // EVENT DELEGATION & INITIALIZATION
+    // =========================================================================
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-action]");
+      if (!btn) return;
+      const action = btn.dataset.action;
+
+      if (action === "goto-tab") {
+        state.activeTab = btn.dataset.tab;
+        state.filter = "all";
+        renderApp();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else if (action === "grade") {
+        const id = btn.dataset.id;
+        const val = btn.dataset.val;
+        state.grades[id] = (state.grades[id] === val) ? null : val;
+        if (!state.grades[id]) delete state.grades[id];
+        saveState();
+        renderApp();
+      } else if (action === "reveal") {
+        state.revealed[btn.dataset.id] = true;
+        renderApp();
+      } else if (action === "reveal-lesson") {
+        const lesson = LESSONS.find(l => l.id === btn.dataset.lesson);
+        if (lesson) {
+          getLessonItems(lesson).forEach(i => { state.revealed[i.id] = true; });
+          renderApp();
+          showToast(`Revealed all answers in ${lesson.code}.`);
+        }
+      } else if (action === "set-filter") {
+        state.filter = btn.dataset.filter;
+        renderApp();
+      } else if (action === "mark-lesson-correct") {
+        const lesson = LESSONS.find(l => l.id === btn.dataset.lesson);
+        if (lesson) {
+          getLessonItems(lesson).forEach(i => { state.grades[i.id] = "correct"; });
+          saveState();
+          renderApp();
+          showToast(`Marked all items in ${lesson.code} as Correct (✓).`);
+        }
+      } else if (action === "reset-lesson") {
+        const lesson = LESSONS.find(l => l.id === btn.dataset.lesson);
+        if (lesson) {
+          getLessonItems(lesson).forEach(i => { delete state.grades[i.id]; delete state.revealed[i.id]; });
+          saveState();
+          renderApp();
+          showToast(`Cleared self-grading marks for ${lesson.code}.`);
+        }
+      }
+    });
+
+    document.getElementById("toggleSelfTest").addEventListener("click", () => {
+      state.selfTestMode = !state.selfTestMode;
+      if (state.selfTestMode) state.revealed = {};
+      renderApp();
+      showToast(state.selfTestMode ? "Self-Test Mode ON: Answers are hidden until revealed." : "Answer Key Mode ON: All official answers visible.");
+    });
+
+    document.getElementById("toggleThai").addEventListener("click", () => {
+      state.showThai = !state.showThai;
+      saveState();
+      renderApp();
+    });
+
+    document.getElementById("studentName").addEventListener("input", (e) => {
+      state.studentName = e.target.value;
+      saveState();
+    });
+
+    document.getElementById("studentNo").addEventListener("input", (e) => {
+      state.studentNo = e.target.value;
+      saveState();
+    });
+
+    document.getElementById("btnExportWord").addEventListener("click", exportWordReport);
+    document.getElementById("btnPrint").addEventListener("click", () => window.print());
+
+    const modal = document.getElementById("confirmModal");
+    document.getElementById("btnResetAll").addEventListener("click", () => modal.classList.add("open"));
+    document.getElementById("modalCancel").addEventListener("click", () => modal.classList.remove("open"));
+    document.getElementById("modalConfirm").addEventListener("click", () => {
+      state.grades = {};
+      state.revealed = {};
+      saveState();
+      modal.classList.remove("open");
+      renderApp();
+      showToast("All self-grading progress has been reset.");
+    });
+
+    // Boot
+    loadState();
+    document.getElementById("studentName").value = state.studentName;
+    document.getElementById("studentNo").value = state.studentNo;
+    renderApp();
+  </script>
+</body>
+</html>
